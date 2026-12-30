@@ -1,35 +1,29 @@
-#calculate cliffs delta
-cliffs.delta <- function(bins, counts){
-  l = length(bins)/2
-  n = sum(counts)
-  denom = 1/(n*l)
+# x: sites_in_bin, n: total_sites, w: bin_width, s: total_width, m: motifs
 
-  num <- counts*(l - 2*(abs(bins)))
-  return( sum(num)/(n*l) )
+raw.excess <- function(x, n, w, s) {
+  x/n - w/s
 }
 
-#centrimo pvalue
-centrimo.p <- function(s, n, total, window){
-  
-  p = binom.test(s, n, p = window/total, "greater")$p.value
-  return (p)
+lower.normal.score <- function(x, n, w, s, m, alpha=0.05) {
+  theta <- x/n
+  z <- qnorm(alpha/(2*m), lower.tail=FALSE)
+  theta - w/s - z*sqrt(theta*(1 - theta)/n)
 }
 
-lower.zeta.score <- function(s, n, total, window, m=2, delta=0.05){
-
-  theta.hat=s/n
-  theta.null=window/total
-  zeta = max(0, abs(theta.hat - theta.null) - sqrt(log(2*m/delta) / total/2 ))
-  
-  return(zeta)
+lower.zeta.score <- function(x, n, w, s, m, alpha=0.05) {
+  x/n - w/s - sqrt(log(2*m/alpha)/(2*n))
 }
 
-lower.credible.region <- function(s, n, total, window, alpha=0.05){
+lower.credible.region <- function(x, n, w, s, m, alpha=0.05) {
+  qbeta(alpha/(2*m), x + 0.5, n - x + 0.5) - w/s
+}
 
-  theta.null=window/total
-  
-  lower.conf <- qbeta(alpha/n, 0.5 + s, 0.5 + n - s)
-  lower.conf<-  lower.conf - theta.null
-  
-  return(lower.conf)
+cliffs.delta <- function(counts) {
+  s <- length(counts)
+  j <- seq_len(s) - (s + 1)/2
+  sum(counts*(s - 4*abs(j)))/(s*sum(counts))
+}
+
+score.rank <- function(score) {
+  rank(-score, ties.method="min")
 }

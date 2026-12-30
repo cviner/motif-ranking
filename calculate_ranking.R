@@ -1,85 +1,43 @@
 source("helper.R")
 
-library(dplyr)
-library(reshape2)
-library(ggplot2)
-
-options('stringsAsFactors'=FALSE)
-
 args <- commandArgs(trailingOnly = TRUE)
 
-if (length(args) < 3) {
-  stop("Usage: Rscript calculate_rankings.R <centrimo.txt or centrimo.tsv> <meta.txt> <sites.txt> [output, default=ranking.txt]")
+if (length(args) < 2) {
+  stop("Usage: Rscript calculate_ranking.R <meta.txt> <sites.txt> [output, default=ranking.txt] [m, default=number of motifs in meta.txt]")
 }
 
-#parse files
-centrimo <- read.csv(args[1], sep="\t")
+meta <- read.delim(args[1], quote="", comment.char="", na.strings=character(0),
+                   colClasses=c(id="character", alt="character"))
+sites <- read.delim(args[2])
 
-# rename needed columns in new centrimo.tsv format, back to prior centrimo.txt
-centrimo <- rename_with(centrimo, recode, motif_id="id", motif_alt_id="alt")
+outfile <- if (length(args) > 2) args[3] else "ranking.txt"
+m <- if (length(args) > 3) as.numeric(args[4]) else nrow(meta)
 
-meta <- read.csv(args[2], sep="\t")
-sites <- read.csv(args[3], sep="\t")
+x <- meta$sites_in_bin
+n <- meta$total_sites
+w <- meta$bin_width
+s <- meta$total_width
 
-outfile <- "ranking.txt"
-if (length(args) > 3) {
-   outfile <- args[4]
+result <- data.frame(
+  id = meta$id,
+  alt = meta$alt,
+  N = meta$n_sequences,
+  n = n,
+  prevalence = n/meta$n_sequences,
+  bin_width = w,
+  log_adj_pvalue = meta$log_adj_pvalue,
+  raw = raw.excess(x, n, w, s),
+  L = lower.normal.score(x, n, w, s, m),
+  zeta = lower.zeta.score(x, n, w, s, m),
+  credible = lower.credible.region(x, n, w, s, m),
+  cliffs.delta = sapply(meta$uid, function(uid) cliffs.delta(na.omit(sites[[uid]])))
+)
+
+result$centrimo.rank <- score.rank(-result$log_adj_pvalue)
+for (score in c("raw", "L", "zeta", "credible", "cliffs.delta")) {
+  result[[paste0(score, ".rank")]] <- score.rank(result[[score]])
 }
 
-get.obs <- function(sites, uid){
-  s <- na.omit(sites[[uid]])
-  start <- -length(s)/2 + 0.5
-  pos <- seq(start, start+length(s)-0.5)
-
-  return(list(pos, s))
-}
-
-calculate_cliffs <- function(uid){
-  counts <- get.obs(sites, uid)
-
-  cliffs.delta(counts[[1]], counts[[2]])
-}
-
-calculate_centrimo <- function(id){
-  row <- centrimo[centrimo$id==id,]
-
-  centrimo.p(row$sites_in_bin, row$total_sites, row$total_width, row$bin_width)
-}
-
-calculate_zeta <- function(id){
-  row <- centrimo[centrimo$id==id,]
-
-  lower.zeta.score(row$sites_in_bin, row$total_sites, row$total_width, row$bin_width)
-}
-
-calculate_credible <- function(id){
-  row <- centrimo[centrimo$id==id,]
-
-  lower.credible.region(row$sites_in_bin, row$total_sites, row$total_width, row$bin_width)
-}
-
-uids <- as.character(meta$uid)
-
-effect.size <- as.data.frame(sapply(uids, calculate_cliffs))
-colnames(effect.size) <- c("cliffs.delta")
-effect.size$uid <- rownames(effect.size)
-
-result <- merge(effect.size, meta, by="uid")[,c("id", "alt", "cliffs.delta")]
-
-result$centrimo <- sapply(result$id, calculate_centrimo)
-result$zeta <- sapply(result$id, calculate_zeta)
-result$credible <- sapply(result$id, calculate_credible)
-
-result <- result[order(-result$cliffs.delta), ]
-result$cliffs.delta.rank <- 1:nrow(result) 
-
-result <- result[order(result$centrimo), ]
-result$centrimo.rank <- 1:nrow(result) 
-
-result <- result[order(-result$zeta), ]
-result$zeta.rank <- 1:nrow(result) 
-
-result <- result[order(-result$credible), ]
-result$credible.rank <- 1:nrow(result) 
+result <- result[order(result$L.rank), ]
 
 write.table(result, outfile, sep="\t", row.names=FALSE, quote=FALSE)

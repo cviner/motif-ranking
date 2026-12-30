@@ -1,0 +1,1495 @@
+group	experiment	batch	target	ensg	release	represented	sample_status	usable	scanned	reason
+primary	THC_0035	1	PHF20	ENSG00000025293	JASPAR2024	0	available	36446	0	no_reference_profile
+primary	THC_0035	1	PHF20	ENSG00000025293	H12CORE	0	available	36446	0	no_reference_profile
+primary	THC_0036	1	PHF20	ENSG00000025293	JASPAR2024	0	available	45526	0	no_reference_profile
+primary	THC_0036	1	PHF20	ENSG00000025293	H12CORE	0	available	45526	0	no_reference_profile
+primary	THC_0045	1	ZNF367	ENSG00000165244	JASPAR2024	0	available	120893	0	no_reference_profile
+primary	THC_0045	1	ZNF367	ENSG00000165244	H12CORE	0	available	120893	0	no_reference_profile
+primary	THC_0046	1	ZNF367	ENSG00000165244	JASPAR2024	0	available	137883	0	no_reference_profile
+primary	THC_0046	1	ZNF367	ENSG00000165244	H12CORE	0	available	137883	0	no_reference_profile
+primary	THC_0070	2	ADNP2	ENSG00000101544	JASPAR2024	0	available	47349	0	no_reference_profile
+primary	THC_0070	2	ADNP2	ENSG00000101544	H12CORE	0	available	47349	0	no_reference_profile
+primary	THC_0071	2	TIGD5	ENSG00000179886	JASPAR2024	0	available	75300	0	no_reference_profile
+primary	THC_0071	2	TIGD5	ENSG00000179886	H12CORE	0	available	75300	0	no_reference_profile
+primary	THC_0072	2	SP140L	ENSG00000185404	JASPAR2024	0	available	153511	0	no_reference_profile
+primary	THC_0072	2	SP140L	ENSG00000185404	H12CORE	0	available	153511	0	no_reference_profile
+primary	THC_0073	2	ZBED9	ENSG00000232040	JASPAR2024	0	available	2010	0	no_reference_profile
+primary	THC_0073	2	ZBED9	ENSG00000232040	H12CORE	0	available	2010	0	no_reference_profile
+primary	THC_0074	2	ZBTB47	ENSG00000114853	JASPAR2024	0	available	49593	0	no_reference_profile
+primary	THC_0074	2	ZBTB47	ENSG00000114853	H12CORE	0	available	49593	0	no_reference_profile
+primary	THC_0075	2	ZNF428	ENSG00000131116	JASPAR2024	0	available	3	0	no_reference_profile
+primary	THC_0075	2	ZNF428	ENSG00000131116	H12CORE	0	available	3	0	no_reference_profile
+primary	THC_0076	2	ZSCAN12	ENSG00000158691	JASPAR2024	0	available	39534	0	no_reference_profile
+primary	THC_0076	2	ZSCAN12	ENSG00000158691	H12CORE	0	available	39534	0	no_reference_profile
+primary	THC_0077	2	ZSCAN2	ENSG00000176371	JASPAR2024	0	available	335	0	no_reference_profile
+primary	THC_0077	2	ZSCAN2	ENSG00000176371	H12CORE	0	available	335	0	no_reference_profile
+primary	THC_0078	2	ZNF215	ENSG00000149054	JASPAR2024	0	available	6071	0	no_reference_profile
+primary	THC_0078	2	ZNF215	ENSG00000149054	H12CORE	0	available	6071	0	no_reference_profile
+primary	THC_0079	2	ZBTB41	ENSG00000177888	JASPAR2024	0	available	50563	0	no_reference_profile
+primary	THC_0079	2	ZBTB41	ENSG00000177888	H12CORE	0	available	50563	0	no_reference_profile
+reference	THC_0080	2	YY1	ENSG00000100811	JASPAR2024	1	available	22255	1000	scan
+reference	THC_0080	2	YY1	ENSG00000100811	H12CORE	1	available	22255	1000	scan
+primary	THC_0081	2	ZBED5	ENSG00000236287	JASPAR2024	0	available	66964	0	no_reference_profile
+primary	THC_0081	2	ZBED5	ENSG00000236287	H12CORE	1	available	66964	66964	scan
+primary	THC_0082	2	ZNF428	ENSG00000131116	JASPAR2024	0	available	651	0	no_reference_profile
+primary	THC_0082	2	ZNF428	ENSG00000131116	H12CORE	0	available	651	0	no_reference_profile
+primary	THC_0083	2	ZBED5	ENSG00000236287	JASPAR2024	0	available	989	0	no_reference_profile
+primary	THC_0083	2	ZBED5	ENSG00000236287	H12CORE	1	available	989	989	scan
+primary	THC_0084	2	TERB1	ENSG00000249961	JASPAR2024	0	available	9232	0	no_reference_profile
+primary	THC_0084	2	TERB1	ENSG00000249961	H12CORE	0	available	9232	0	no_reference_profile
+reference	THC_0085	2	RFX5	ENSG00000143390	JASPAR2024	1	available	72657	1000	scan
+reference	THC_0085	2	RFX5	ENSG00000143390	H12CORE	1	available	72657	1000	scan
+primary	THC_0086	2	PEG3	ENSG00000198300	JASPAR2024	0	available	5146	0	no_reference_profile
+primary	THC_0086	2	PEG3	ENSG00000198300	H12CORE	0	available	5146	0	no_reference_profile
+primary	THC_0087	2	DNTTIP1	ENSG00000101457	JASPAR2024	0	available	107309	0	no_reference_profile
+primary	THC_0087	2	DNTTIP1	ENSG00000101457	H12CORE	0	available	107309	0	no_reference_profile
+primary	THC_0088	2	GLYR1	ENSG00000140632	JASPAR2024	0	available	67147	0	no_reference_profile
+primary	THC_0088	2	GLYR1	ENSG00000140632	H12CORE	0	available	67147	0	no_reference_profile
+primary	THC_0090	2	SP140L	ENSG00000185404	JASPAR2024	0	available	72093	0	no_reference_profile
+primary	THC_0090	2	SP140L	ENSG00000185404	H12CORE	0	available	72093	0	no_reference_profile
+primary	THC_0092	2	THYN1	ENSG00000151500	JASPAR2024	0	available	164	0	no_reference_profile
+primary	THC_0092	2	THYN1	ENSG00000151500	H12CORE	0	available	164	0	no_reference_profile
+primary	THC_0099	2	ZBED2	ENSG00000177494	JASPAR2024	1	available	244	244	scan
+primary	THC_0099	2	ZBED2	ENSG00000177494	H12CORE	0	available	244	0	no_reference_profile
+primary	THC_0100	2	RFX8	ENSG00000196460	JASPAR2024	0	available	276	0	no_reference_profile
+primary	THC_0100	2	RFX8	ENSG00000196460	H12CORE	0	available	276	0	no_reference_profile
+primary	THC_0101	2	ZBED2	ENSG00000177494	JASPAR2024	1	available	8936	8936	scan
+primary	THC_0101	2	ZBED2	ENSG00000177494	H12CORE	0	available	8936	0	no_reference_profile
+primary	THC_0102	2	ZNF318	ENSG00000171467	JASPAR2024	0	available	133	0	no_reference_profile
+primary	THC_0102	2	ZNF318	ENSG00000171467	H12CORE	0	available	133	0	no_reference_profile
+primary	THC_0103	2	AKAP8	ENSG00000105127	JASPAR2024	0	available	572	0	no_reference_profile
+primary	THC_0103	2	AKAP8	ENSG00000105127	H12CORE	0	available	572	0	no_reference_profile
+primary	THC_0104	2	TIGD3	ENSG00000173825	JASPAR2024	0	available	82728	0	no_reference_profile
+primary	THC_0104	2	TIGD3	ENSG00000173825	H12CORE	0	available	82728	0	no_reference_profile
+primary	THC_0105	2	ZSCAN18	ENSG00000121413	JASPAR2024	0	available	3722	0	no_reference_profile
+primary	THC_0105	2	ZSCAN18	ENSG00000121413	H12CORE	0	available	3722	0	no_reference_profile
+primary	THC_0106	2	SMYD3	ENSG00000185420	JASPAR2024	0	available	153	0	no_reference_profile
+primary	THC_0106	2	SMYD3	ENSG00000185420	H12CORE	0	available	153	0	no_reference_profile
+primary	THC_0107	2	ZSCAN12	ENSG00000158691	JASPAR2024	0	available	446	0	no_reference_profile
+primary	THC_0107	2	ZSCAN12	ENSG00000158691	H12CORE	0	available	446	0	no_reference_profile
+primary	THC_0108	2	AKAP8	ENSG00000105127	JASPAR2024	0	available	259	0	no_reference_profile
+primary	THC_0108	2	AKAP8	ENSG00000105127	H12CORE	0	available	259	0	no_reference_profile
+primary	THC_0109	2	ANKZF1	ENSG00000163516	JASPAR2024	0	available	1994	0	no_reference_profile
+primary	THC_0109	2	ANKZF1	ENSG00000163516	H12CORE	0	available	1994	0	no_reference_profile
+primary	THC_0110	2	TIGD4	ENSG00000169989	JASPAR2024	0	available	15747	0	no_reference_profile
+primary	THC_0110	2	TIGD4	ENSG00000169989	H12CORE	0	available	15747	0	no_reference_profile
+primary	THC_0111	2	ZNF318	ENSG00000171467	JASPAR2024	0	available	2814	0	no_reference_profile
+primary	THC_0111	2	ZNF318	ENSG00000171467	H12CORE	0	available	2814	0	no_reference_profile
+reference	THC_0112	2	ZSCAN4	ENSG00000180532	JASPAR2024	1	available	2252	1000	scan
+reference	THC_0112	2	ZSCAN4	ENSG00000180532	H12CORE	1	available	2252	1000	scan
+primary	THC_0113	2	TIGD5	ENSG00000179886	JASPAR2024	0	available	2086	0	no_reference_profile
+primary	THC_0113	2	TIGD5	ENSG00000179886	H12CORE	0	available	2086	0	no_reference_profile
+primary	THC_0114	2	ZBTB47	ENSG00000114853	JASPAR2024	0	available	17186	0	no_reference_profile
+primary	THC_0114	2	ZBTB47	ENSG00000114853	H12CORE	0	available	17186	0	no_reference_profile
+primary	THC_0116	2	ZBED9	ENSG00000232040	JASPAR2024	0	available	64236	0	no_reference_profile
+primary	THC_0116	2	ZBED9	ENSG00000232040	H12CORE	0	available	64236	0	no_reference_profile
+primary	THC_0117	2	BATF2	ENSG00000168062	JASPAR2024	0	available	21609	0	no_reference_profile
+primary	THC_0117	2	BATF2	ENSG00000168062	H12CORE	0	available	21609	0	no_reference_profile
+primary	THC_0118	2	BATF2	ENSG00000168062	JASPAR2024	0	available	21931	0	no_reference_profile
+primary	THC_0118	2	BATF2	ENSG00000168062	H12CORE	0	available	21931	0	no_reference_profile
+primary	THC_0119	2	ZNF215	ENSG00000149054	JASPAR2024	0	available	1798	0	no_reference_profile
+primary	THC_0119	2	ZNF215	ENSG00000149054	H12CORE	0	available	1798	0	no_reference_profile
+primary	THC_0120	2	ADNP2	ENSG00000101544	JASPAR2024	0	available	14226	0	no_reference_profile
+primary	THC_0120	2	ADNP2	ENSG00000101544	H12CORE	0	available	14226	0	no_reference_profile
+reference	THC_0121	2	RFX5	ENSG00000143390	JASPAR2024	1	available	31867	1000	scan
+reference	THC_0121	2	RFX5	ENSG00000143390	H12CORE	1	available	31867	1000	scan
+primary	THC_0130	2	TRAFD1	ENSG00000135148	JASPAR2024	0	available	104	0	no_reference_profile
+primary	THC_0130	2	TRAFD1	ENSG00000135148	H12CORE	0	available	104	0	no_reference_profile
+primary	THC_0131	2	NACC2	ENSG00000148411	JASPAR2024	0	available	4629	0	no_reference_profile
+primary	THC_0131	2	NACC2	ENSG00000148411	H12CORE	0	available	4629	0	no_reference_profile
+primary	THC_0132	2	SGSM2	ENSG00000141258	JASPAR2024	0	available	142204	0	no_reference_profile
+primary	THC_0132	2	SGSM2	ENSG00000141258	H12CORE	0	available	142204	0	no_reference_profile
+primary	THC_0133	2	SGSM2	ENSG00000141258	JASPAR2024	0	available	1020	0	no_reference_profile
+primary	THC_0133	2	SGSM2	ENSG00000141258	H12CORE	0	available	1020	0	no_reference_profile
+primary	THC_0134	2	ZBTB8A	ENSG00000160062	JASPAR2024	0	available	54439	0	no_reference_profile
+primary	THC_0134	2	ZBTB8A	ENSG00000160062	H12CORE	0	available	54439	0	no_reference_profile
+primary	THC_0135	2	TRAFD1	ENSG00000135148	JASPAR2024	0	available	113	0	no_reference_profile
+primary	THC_0135	2	TRAFD1	ENSG00000135148	H12CORE	0	available	113	0	no_reference_profile
+primary	THC_0136	2	ZBTB46	ENSG00000130584	JASPAR2024	0	available	16135	0	no_reference_profile
+primary	THC_0136	2	ZBTB46	ENSG00000130584	H12CORE	0	available	16135	0	no_reference_profile
+primary	THC_0137	2	TIGD5	ENSG00000179886	JASPAR2024	0	repeated_sample		0	repeated_sample
+primary	THC_0137	2	TIGD5	ENSG00000179886	H12CORE	0	repeated_sample		0	repeated_sample
+primary	THC_0138	2	ZSCAN18	ENSG00000121413	JASPAR2024	0	available	288	0	no_reference_profile
+primary	THC_0138	2	ZSCAN18	ENSG00000121413	H12CORE	0	available	288	0	no_reference_profile
+primary	THC_0139	2	AC008770	ENSG00000267179	JASPAR2024	0	available	633	0	no_reference_profile
+primary	THC_0139	2	AC008770	ENSG00000267179	H12CORE	0	available	633	0	no_reference_profile
+primary	THC_0140	2	ZBED3	ENSG00000132846	JASPAR2024	0	available	88	0	no_reference_profile
+primary	THC_0140	2	ZBED3	ENSG00000132846	H12CORE	0	available	88	0	no_reference_profile
+primary	THC_0141	2	ZBTB8B	ENSG00000273274	JASPAR2024	0	available	24444	0	no_reference_profile
+primary	THC_0141	2	ZBTB8B	ENSG00000273274	H12CORE	0	available	24444	0	no_reference_profile
+primary	THC_0142	2	ARHGAP35	ENSG00000160007	JASPAR2024	0	available	104	0	no_reference_profile
+primary	THC_0142	2	ARHGAP35	ENSG00000160007	H12CORE	0	available	104	0	no_reference_profile
+primary	THC_0143	2	ZBTB8B	ENSG00000273274	JASPAR2024	0	available	10028	0	no_reference_profile
+primary	THC_0143	2	ZBTB8B	ENSG00000273274	H12CORE	0	available	10028	0	no_reference_profile
+primary	THC_0144	2	PHF21A	ENSG00000135365	JASPAR2024	0	available	47876	0	no_reference_profile
+primary	THC_0144	2	PHF21A	ENSG00000135365	H12CORE	0	available	47876	0	no_reference_profile
+primary	THC_0145	2	ZSCAN25	ENSG00000197037	JASPAR2024	0	available	38497	0	no_reference_profile
+primary	THC_0145	2	ZSCAN25	ENSG00000197037	H12CORE	0	available	38497	0	no_reference_profile
+primary	THC_0146	2	TIGD3	ENSG00000173825	JASPAR2024	0	available	113918	0	no_reference_profile
+primary	THC_0146	2	TIGD3	ENSG00000173825	H12CORE	0	available	113918	0	no_reference_profile
+primary	THC_0147	2	ZBTB8A	ENSG00000160062	JASPAR2024	0	available	48723	0	no_reference_profile
+primary	THC_0147	2	ZBTB8A	ENSG00000160062	H12CORE	0	available	48723	0	no_reference_profile
+primary	THC_0148	2	GLYR1	ENSG00000140632	JASPAR2024	0	available	98837	0	no_reference_profile
+primary	THC_0148	2	GLYR1	ENSG00000140632	H12CORE	0	available	98837	0	no_reference_profile
+primary	THC_0149	2	ZBTB40	ENSG00000184677	JASPAR2024	0	available	74115	0	no_reference_profile
+primary	THC_0149	2	ZBTB40	ENSG00000184677	H12CORE	1	available	74115	74115	scan
+primary	THC_0150	2	TBPL1	ENSG00000028839	JASPAR2024	0	available	31968	0	no_reference_profile
+primary	THC_0150	2	TBPL1	ENSG00000028839	H12CORE	0	available	31968	0	no_reference_profile
+primary	THC_0151	2	THYN1	ENSG00000151500	JASPAR2024	0	available	599	0	no_reference_profile
+primary	THC_0151	2	THYN1	ENSG00000151500	H12CORE	0	available	599	0	no_reference_profile
+primary	THC_0152	2	DNTTIP1	ENSG00000101457	JASPAR2024	0	available	4302	0	no_reference_profile
+primary	THC_0152	2	DNTTIP1	ENSG00000101457	H12CORE	0	available	4302	0	no_reference_profile
+reference	THC_0153	2	ZSCAN4	ENSG00000180532	JASPAR2024	1	available	47380	1000	scan
+reference	THC_0153	2	ZSCAN4	ENSG00000180532	H12CORE	1	available	47380	1000	scan
+primary	THC_0154	2	SAFB2	ENSG00000130254	JASPAR2024	0	available	753	0	no_reference_profile
+primary	THC_0154	2	SAFB2	ENSG00000130254	H12CORE	0	available	753	0	no_reference_profile
+primary	THC_0155	2	ZBTB41	ENSG00000177888	JASPAR2024	0	available	57307	0	no_reference_profile
+primary	THC_0155	2	ZBTB41	ENSG00000177888	H12CORE	0	available	57307	0	no_reference_profile
+primary	THC_0156	2	ZBTB40	ENSG00000184677	JASPAR2024	0	available	2899	0	no_reference_profile
+primary	THC_0156	2	ZBTB40	ENSG00000184677	H12CORE	1	available	2899	2899	scan
+primary	THC_0157	2	RFX8	ENSG00000196460	JASPAR2024	0	available	725	0	no_reference_profile
+primary	THC_0157	2	RFX8	ENSG00000196460	H12CORE	0	available	725	0	no_reference_profile
+primary	THC_0158	2	ZBTB46	ENSG00000130584	JASPAR2024	0	available	1270	0	no_reference_profile
+primary	THC_0158	2	ZBTB46	ENSG00000130584	H12CORE	0	available	1270	0	no_reference_profile
+primary	THC_0159	2	ZBTB40	ENSG00000184677	JASPAR2024	0	repeated_sample		0	repeated_sample
+primary	THC_0159	2	ZBTB40	ENSG00000184677	H12CORE	1	repeated_sample		0	repeated_sample
+primary	THC_0160	2	TERB1	ENSG00000249961	JASPAR2024	0	available	1253	0	no_reference_profile
+primary	THC_0160	2	TERB1	ENSG00000249961	H12CORE	0	available	1253	0	no_reference_profile
+primary	THC_0161	2	AKAP8L	ENSG00000011243	JASPAR2024	0	available	214	0	no_reference_profile
+primary	THC_0161	2	AKAP8L	ENSG00000011243	H12CORE	0	available	214	0	no_reference_profile
+primary	THC_0162	2	PHF21A	ENSG00000135365	JASPAR2024	0	available	31	0	no_reference_profile
+primary	THC_0162	2	PHF21A	ENSG00000135365	H12CORE	0	available	31	0	no_reference_profile
+primary	THC_0163	2	AKAP8L	ENSG00000011243	JASPAR2024	0	available	823	0	no_reference_profile
+primary	THC_0163	2	AKAP8L	ENSG00000011243	H12CORE	0	available	823	0	no_reference_profile
+primary	THC_0164	2	PEG3	ENSG00000198300	JASPAR2024	0	available	631	0	no_reference_profile
+primary	THC_0164	2	PEG3	ENSG00000198300	H12CORE	0	available	631	0	no_reference_profile
+primary	THC_0165	2	ANKZF1	ENSG00000163516	JASPAR2024	0	available	140709	0	no_reference_profile
+primary	THC_0165	2	ANKZF1	ENSG00000163516	H12CORE	0	available	140709	0	no_reference_profile
+primary	THC_0166	2	ARHGAP35	ENSG00000160007	JASPAR2024	0	available	274	0	no_reference_profile
+primary	THC_0166	2	ARHGAP35	ENSG00000160007	H12CORE	0	available	274	0	no_reference_profile
+primary	THC_0167	2	AC008770	ENSG00000267179	JASPAR2024	0	available	3537	0	no_reference_profile
+primary	THC_0167	2	AC008770	ENSG00000267179	H12CORE	0	available	3537	0	no_reference_profile
+primary	THC_0168	2	ZBED3	ENSG00000132846	JASPAR2024	0	available	139	0	no_reference_profile
+primary	THC_0168	2	ZBED3	ENSG00000132846	H12CORE	0	available	139	0	no_reference_profile
+primary	THC_0170	2	TBPL1	ENSG00000028839	JASPAR2024	0	available	3780	0	no_reference_profile
+primary	THC_0170	2	TBPL1	ENSG00000028839	H12CORE	0	available	3780	0	no_reference_profile
+primary	THC_0171	2	NACC2	ENSG00000148411	JASPAR2024	0	available	13038	0	no_reference_profile
+primary	THC_0171	2	NACC2	ENSG00000148411	H12CORE	0	available	13038	0	no_reference_profile
+primary	THC_0172	2	THAP11	ENSG00000168286	JASPAR2024	1	available	13862	13862	scan
+primary	THC_0172	2	THAP11	ENSG00000168286	H12CORE	0	available	13862	0	no_reference_profile
+primary	THC_0173	2	SMYD3	ENSG00000185420	JASPAR2024	0	repeated_sample		0	repeated_sample
+primary	THC_0173	2	SMYD3	ENSG00000185420	H12CORE	0	repeated_sample		0	repeated_sample
+primary	THC_0174	2	ZSCAN2	ENSG00000176371	JASPAR2024	0	available	25424	0	no_reference_profile
+primary	THC_0174	2	ZSCAN2	ENSG00000176371	H12CORE	0	available	25424	0	no_reference_profile
+primary	THC_0175	2	ZSCAN25	ENSG00000197037	JASPAR2024	0	available	43181	0	no_reference_profile
+primary	THC_0175	2	ZSCAN25	ENSG00000197037	H12CORE	0	available	43181	0	no_reference_profile
+primary	THC_0176	2	SAFB2	ENSG00000130254	JASPAR2024	0	available	675	0	no_reference_profile
+primary	THC_0176	2	SAFB2	ENSG00000130254	H12CORE	0	available	675	0	no_reference_profile
+reference	THC_0177	2	YY1	ENSG00000100811	JASPAR2024	1	available	28470	1000	scan
+reference	THC_0177	2	YY1	ENSG00000100811	H12CORE	1	available	28470	1000	scan
+primary	THC_0178	2	TRAFD1	ENSG00000135148	JASPAR2024	0	repeated_sample		0	repeated_sample
+primary	THC_0178	2	TRAFD1	ENSG00000135148	H12CORE	0	repeated_sample		0	repeated_sample
+primary	THC_0179	2	NACC2	ENSG00000148411	JASPAR2024	0	repeated_sample		0	repeated_sample
+primary	THC_0179	2	NACC2	ENSG00000148411	H12CORE	0	repeated_sample		0	repeated_sample
+primary	THC_0180	2	SGSM2	ENSG00000141258	JASPAR2024	0	repeated_sample		0	repeated_sample
+primary	THC_0180	2	SGSM2	ENSG00000141258	H12CORE	0	repeated_sample		0	repeated_sample
+primary	THC_0181	2	ZBTB8A	ENSG00000160062	JASPAR2024	0	repeated_sample		0	repeated_sample
+primary	THC_0181	2	ZBTB8A	ENSG00000160062	H12CORE	0	repeated_sample		0	repeated_sample
+primary	THC_0182	2	TIGD5	ENSG00000179886	JASPAR2024	0	repeated_sample		0	repeated_sample
+primary	THC_0182	2	TIGD5	ENSG00000179886	H12CORE	0	repeated_sample		0	repeated_sample
+primary	THC_0183	2	ZSCAN25	ENSG00000197037	JASPAR2024	0	repeated_sample		0	repeated_sample
+primary	THC_0183	2	ZSCAN25	ENSG00000197037	H12CORE	0	repeated_sample		0	repeated_sample
+primary	THC_0184	2	GLYR1	ENSG00000140632	JASPAR2024	0	repeated_sample		0	repeated_sample
+primary	THC_0184	2	GLYR1	ENSG00000140632	H12CORE	0	repeated_sample		0	repeated_sample
+primary	THC_0185	3	SP140	ENSG00000079263	JASPAR2024	0	available	395	0	no_reference_profile
+primary	THC_0185	3	SP140	ENSG00000079263	H12CORE	0	available	395	0	no_reference_profile
+primary	THC_0186	3	TIGD7	ENSG00000140993	JASPAR2024	0	available	377	0	no_reference_profile
+primary	THC_0186	3	TIGD7	ENSG00000140993	H12CORE	0	available	377	0	no_reference_profile
+reference	THC_0187	3	ELF3	ENSG00000163435	JASPAR2024	1	available	66962	1000	scan
+reference	THC_0187	3	ELF3	ENSG00000163435	H12CORE	1	available	66962	1000	scan
+primary	THC_0188	3	SETBP1	ENSG00000152217	JASPAR2024	0	available	218	0	no_reference_profile
+primary	THC_0188	3	SETBP1	ENSG00000152217	H12CORE	0	available	218	0	no_reference_profile
+primary	THC_0189	3	ZFTA	ENSG00000188070	JASPAR2024	0	available	80101	0	no_reference_profile
+primary	THC_0189	3	ZFTA	ENSG00000188070	H12CORE	0	available	80101	0	no_reference_profile
+primary	THC_0190	3	BHLHA9	ENSG00000205899	JASPAR2024	0	available	12680	0	no_reference_profile
+primary	THC_0190	3	BHLHA9	ENSG00000205899	H12CORE	0	available	12680	0	no_reference_profile
+primary	THC_0191	3	AC092835	ENSG00000233757	JASPAR2024	0	available	7660	0	no_reference_profile
+primary	THC_0191	3	AC092835	ENSG00000233757	H12CORE	0	available	7660	0	no_reference_profile
+primary	THC_0192	3	DZIP1	ENSG00000134874	JASPAR2024	0	available	503	0	no_reference_profile
+primary	THC_0192	3	DZIP1	ENSG00000134874	H12CORE	0	available	503	0	no_reference_profile
+primary	THC_0193	3	SP140	ENSG00000079263	JASPAR2024	0	available	2001	0	no_reference_profile
+primary	THC_0193	3	SP140	ENSG00000079263	H12CORE	0	available	2001	0	no_reference_profile
+primary	THC_0194	3	TIGD7	ENSG00000140993	JASPAR2024	0	available	2855	0	no_reference_profile
+primary	THC_0194	3	TIGD7	ENSG00000140993	H12CORE	0	available	2855	0	no_reference_profile
+reference	THC_0195	3	ELF3	ENSG00000163435	JASPAR2024	1	available	82012	1000	scan
+reference	THC_0195	3	ELF3	ENSG00000163435	H12CORE	1	available	82012	1000	scan
+primary	THC_0196	3	SETBP1	ENSG00000152217	JASPAR2024	0	available	2380	0	no_reference_profile
+primary	THC_0196	3	SETBP1	ENSG00000152217	H12CORE	0	available	2380	0	no_reference_profile
+primary	THC_0197	3	ZFTA	ENSG00000188070	JASPAR2024	0	available	64056	0	no_reference_profile
+primary	THC_0197	3	ZFTA	ENSG00000188070	H12CORE	0	available	64056	0	no_reference_profile
+primary	THC_0198	3	BHLHA9	ENSG00000205899	JASPAR2024	0	available	65332	0	no_reference_profile
+primary	THC_0198	3	BHLHA9	ENSG00000205899	H12CORE	0	available	65332	0	no_reference_profile
+primary	THC_0199	3	AC092835	ENSG00000233757	JASPAR2024	0	available	31024	0	no_reference_profile
+primary	THC_0199	3	AC092835	ENSG00000233757	H12CORE	0	available	31024	0	no_reference_profile
+primary	THC_0200	3	DZIP1	ENSG00000134874	JASPAR2024	0	available	646	0	no_reference_profile
+primary	THC_0200	3	DZIP1	ENSG00000134874	H12CORE	0	available	646	0	no_reference_profile
+reference	THC_0201	3	CTCF	ENSG00000102974	JASPAR2024	1	available	87774	1000	scan
+reference	THC_0201	3	CTCF	ENSG00000102974	H12CORE	1	available	87774	1000	scan
+primary	THC_0202	3	ZNF500	ENSG00000103199	JASPAR2024	0	available	11635	0	no_reference_profile
+primary	THC_0202	3	ZNF500	ENSG00000103199	H12CORE	0	available	11635	0	no_reference_profile
+primary	THC_0203	3	ZNF503	ENSG00000165655	JASPAR2024	0	available	2232	0	no_reference_profile
+primary	THC_0203	3	ZNF503	ENSG00000165655	H12CORE	0	available	2232	0	no_reference_profile
+primary	THC_0204	3	ZNF507	ENSG00000168813	JASPAR2024	0	available	3845	0	no_reference_profile
+primary	THC_0204	3	ZNF507	ENSG00000168813	H12CORE	0	available	3845	0	no_reference_profile
+primary	THC_0205	3	ZNF446	ENSG00000083838	JASPAR2024	0	available	217	0	no_reference_profile
+primary	THC_0205	3	ZNF446	ENSG00000083838	H12CORE	0	available	217	0	no_reference_profile
+primary	THC_0206	3	ZNF606	ENSG00000166704	JASPAR2024	0	available	358	0	no_reference_profile
+primary	THC_0206	3	ZNF606	ENSG00000166704	H12CORE	0	available	358	0	no_reference_profile
+primary	THC_0207	3	ZNF750	ENSG00000141579	JASPAR2024	0	available	547	0	no_reference_profile
+primary	THC_0207	3	ZNF750	ENSG00000141579	H12CORE	0	available	547	0	no_reference_profile
+primary	THC_0208	3	ZNF827	ENSG00000151612	JASPAR2024	0	available	9983	0	no_reference_profile
+primary	THC_0208	3	ZNF827	ENSG00000151612	H12CORE	0	available	9983	0	no_reference_profile
+reference	THC_0209	3	CTCF	ENSG00000102974	JASPAR2024	1	available	115326	1000	scan
+reference	THC_0209	3	CTCF	ENSG00000102974	H12CORE	1	available	115326	1000	scan
+primary	THC_0210	3	ZNF500	ENSG00000103199	JASPAR2024	0	available	55708	0	no_reference_profile
+primary	THC_0210	3	ZNF500	ENSG00000103199	H12CORE	0	available	55708	0	no_reference_profile
+primary	THC_0211	3	ZNF503	ENSG00000165655	JASPAR2024	0	available	1136	0	no_reference_profile
+primary	THC_0211	3	ZNF503	ENSG00000165655	H12CORE	0	available	1136	0	no_reference_profile
+primary	THC_0212	3	ZNF507	ENSG00000168813	JASPAR2024	0	available	43525	0	no_reference_profile
+primary	THC_0212	3	ZNF507	ENSG00000168813	H12CORE	0	available	43525	0	no_reference_profile
+primary	THC_0213	3	ZNF446	ENSG00000083838	JASPAR2024	0	available	21426	0	no_reference_profile
+primary	THC_0213	3	ZNF446	ENSG00000083838	H12CORE	0	available	21426	0	no_reference_profile
+primary	THC_0214	3	ZNF606	ENSG00000166704	JASPAR2024	0	available	28070	0	no_reference_profile
+primary	THC_0214	3	ZNF606	ENSG00000166704	H12CORE	0	available	28070	0	no_reference_profile
+primary	THC_0215	3	ZNF750	ENSG00000141579	JASPAR2024	0	available	42169	0	no_reference_profile
+primary	THC_0215	3	ZNF750	ENSG00000141579	H12CORE	0	available	42169	0	no_reference_profile
+primary	THC_0216	3	ZNF827	ENSG00000151612	JASPAR2024	0	available	45997	0	no_reference_profile
+primary	THC_0216	3	ZNF827	ENSG00000151612	H12CORE	0	available	45997	0	no_reference_profile
+primary	THC_0217	3	POGK	ENSG00000143157	JASPAR2024	0	no_file		0	no_file
+primary	THC_0217	3	POGK	ENSG00000143157	H12CORE	0	no_file		0	no_file
+primary	THC_0218	3	KDM5B	ENSG00000117139	JASPAR2024	0	available	11376	0	no_reference_profile
+primary	THC_0218	3	KDM5B	ENSG00000117139	H12CORE	0	available	11376	0	no_reference_profile
+primary	THC_0219	3	ZBTB5	ENSG00000168795	JASPAR2024	0	available	389	0	no_reference_profile
+primary	THC_0219	3	ZBTB5	ENSG00000168795	H12CORE	0	available	389	0	no_reference_profile
+primary	THC_0220	3	AHCTF1	ENSG00000153207	JASPAR2024	0	available	195	0	no_reference_profile
+primary	THC_0220	3	AHCTF1	ENSG00000153207	H12CORE	0	available	195	0	no_reference_profile
+primary	THC_0221	3	KIN	ENSG00000151657	JASPAR2024	0	available	296	0	no_reference_profile
+primary	THC_0221	3	KIN	ENSG00000151657	H12CORE	0	available	296	0	no_reference_profile
+primary	THC_0222	3	PRDM10	ENSG00000170325	JASPAR2024	0	available	71868	0	no_reference_profile
+primary	THC_0222	3	PRDM10	ENSG00000170325	H12CORE	0	available	71868	0	no_reference_profile
+primary	THC_0223	3	PRDM13	ENSG00000112238	JASPAR2024	0	available	34017	0	no_reference_profile
+primary	THC_0223	3	PRDM13	ENSG00000112238	H12CORE	1	available	34017	34017	scan
+primary	THC_0224	3	CAMTA2	ENSG00000108509	JASPAR2024	0	available	182	0	no_reference_profile
+primary	THC_0224	3	CAMTA2	ENSG00000108509	H12CORE	0	available	182	0	no_reference_profile
+primary	THC_0225	3	POGK	ENSG00000143157	JASPAR2024	0	available	14295	0	no_reference_profile
+primary	THC_0225	3	POGK	ENSG00000143157	H12CORE	0	available	14295	0	no_reference_profile
+primary	THC_0226	3	KDM5B	ENSG00000117139	JASPAR2024	0	available	24784	0	no_reference_profile
+primary	THC_0226	3	KDM5B	ENSG00000117139	H12CORE	0	available	24784	0	no_reference_profile
+primary	THC_0227	3	ZBTB5	ENSG00000168795	JASPAR2024	0	available	1129	0	no_reference_profile
+primary	THC_0227	3	ZBTB5	ENSG00000168795	H12CORE	0	available	1129	0	no_reference_profile
+primary	THC_0228	3	AHCTF1	ENSG00000153207	JASPAR2024	0	available	619	0	no_reference_profile
+primary	THC_0228	3	AHCTF1	ENSG00000153207	H12CORE	0	available	619	0	no_reference_profile
+primary	THC_0229	3	KIN	ENSG00000151657	JASPAR2024	0	available	2541	0	no_reference_profile
+primary	THC_0229	3	KIN	ENSG00000151657	H12CORE	0	available	2541	0	no_reference_profile
+primary	THC_0230	3	PRDM10	ENSG00000170325	JASPAR2024	0	available	91131	0	no_reference_profile
+primary	THC_0230	3	PRDM10	ENSG00000170325	H12CORE	0	available	91131	0	no_reference_profile
+primary	THC_0231	3	PRDM13	ENSG00000112238	JASPAR2024	0	available	86698	0	no_reference_profile
+primary	THC_0231	3	PRDM13	ENSG00000112238	H12CORE	1	available	86698	86698	scan
+primary	THC_0232	3	CAMTA2	ENSG00000108509	JASPAR2024	0	available	267	0	no_reference_profile
+primary	THC_0232	3	CAMTA2	ENSG00000108509	H12CORE	0	available	267	0	no_reference_profile
+primary	THC_0233	3	AKNA	ENSG00000106948	JASPAR2024	0	available	689	0	no_reference_profile
+primary	THC_0233	3	AKNA	ENSG00000106948	H12CORE	0	available	689	0	no_reference_profile
+primary	THC_0234	3	NCOA1	ENSG00000084676	JASPAR2024	0	available	697	0	no_reference_profile
+primary	THC_0234	3	NCOA1	ENSG00000084676	H12CORE	0	available	697	0	no_reference_profile
+primary	THC_0235	3	CXXC4	ENSG00000168772	JASPAR2024	0	available	27315	0	no_reference_profile
+primary	THC_0235	3	CXXC4	ENSG00000168772	H12CORE	0	available	27315	0	no_reference_profile
+primary	THC_0236	3	ATMIN	ENSG00000166454	JASPAR2024	0	available	18448	0	no_reference_profile
+primary	THC_0236	3	ATMIN	ENSG00000166454	H12CORE	0	available	18448	0	no_reference_profile
+primary	THC_0237	3	ZBED4	ENSG00000100426	JASPAR2024	1	available	23124	23124	scan
+primary	THC_0237	3	ZBED4	ENSG00000100426	H12CORE	0	available	23124	0	no_reference_profile
+primary	THC_0238	3	CHAMP1	ENSG00000198824	JASPAR2024	0	available	252	0	no_reference_profile
+primary	THC_0238	3	CHAMP1	ENSG00000198824	H12CORE	0	available	252	0	no_reference_profile
+primary	THC_0239	3	JRK	ENSG00000234616	JASPAR2024	0	available	6163	0	no_reference_profile
+primary	THC_0239	3	JRK	ENSG00000234616	H12CORE	0	available	6163	0	no_reference_profile
+primary	THC_0240	3	FBXL19	ENSG00000099364	JASPAR2024	0	available	13825	0	no_reference_profile
+primary	THC_0240	3	FBXL19	ENSG00000099364	H12CORE	0	available	13825	0	no_reference_profile
+primary	THC_0241	3	AKNA	ENSG00000106948	JASPAR2024	0	available	32	0	no_reference_profile
+primary	THC_0241	3	AKNA	ENSG00000106948	H12CORE	0	available	32	0	no_reference_profile
+primary	THC_0242	3	NCOA1	ENSG00000084676	JASPAR2024	0	no_file		0	no_file
+primary	THC_0242	3	NCOA1	ENSG00000084676	H12CORE	0	no_file		0	no_file
+primary	THC_0243	3	CXXC4	ENSG00000168772	JASPAR2024	0	available	19233	0	no_reference_profile
+primary	THC_0243	3	CXXC4	ENSG00000168772	H12CORE	0	available	19233	0	no_reference_profile
+primary	THC_0244	3	ATMIN	ENSG00000166454	JASPAR2024	0	available	27207	0	no_reference_profile
+primary	THC_0244	3	ATMIN	ENSG00000166454	H12CORE	0	available	27207	0	no_reference_profile
+primary	THC_0245	3	ZBED4	ENSG00000100426	JASPAR2024	1	available	25729	25729	scan
+primary	THC_0245	3	ZBED4	ENSG00000100426	H12CORE	0	available	25729	0	no_reference_profile
+primary	THC_0246	3	CHAMP1	ENSG00000198824	JASPAR2024	0	available	1049	0	no_reference_profile
+primary	THC_0246	3	CHAMP1	ENSG00000198824	H12CORE	0	available	1049	0	no_reference_profile
+primary	THC_0247	3	JRK	ENSG00000234616	JASPAR2024	0	available	9029	0	no_reference_profile
+primary	THC_0247	3	JRK	ENSG00000234616	H12CORE	0	available	9029	0	no_reference_profile
+primary	THC_0248	3	FBXL19	ENSG00000099364	JASPAR2024	0	available	15030	0	no_reference_profile
+primary	THC_0248	3	FBXL19	ENSG00000099364	H12CORE	0	available	15030	0	no_reference_profile
+primary	THC_0249	3	CAMTA1	ENSG00000171735	JASPAR2024	0	available	3217	0	no_reference_profile
+primary	THC_0249	3	CAMTA1	ENSG00000171735	H12CORE	0	available	3217	0	no_reference_profile
+primary	THC_0250	3	SCML4	ENSG00000146285	JASPAR2024	0	available	2966	0	no_reference_profile
+primary	THC_0250	3	SCML4	ENSG00000146285	H12CORE	0	available	2966	0	no_reference_profile
+primary	THC_0251	3	THAP2	ENSG00000173451	JASPAR2024	0	available	10794	0	no_reference_profile
+primary	THC_0251	3	THAP2	ENSG00000173451	H12CORE	0	available	10794	0	no_reference_profile
+reference	THC_0253	3	YY1	ENSG00000100811	JASPAR2024	1	repeated_sample		0	repeated_sample
+reference	THC_0253	3	YY1	ENSG00000100811	H12CORE	1	repeated_sample		0	repeated_sample
+primary	THC_0257	3	CAMTA1	ENSG00000171735	JASPAR2024	0	available	10693	0	no_reference_profile
+primary	THC_0257	3	CAMTA1	ENSG00000171735	H12CORE	0	available	10693	0	no_reference_profile
+primary	THC_0258	3	SCML4	ENSG00000146285	JASPAR2024	0	available	25976	0	no_reference_profile
+primary	THC_0258	3	SCML4	ENSG00000146285	H12CORE	0	available	25976	0	no_reference_profile
+primary	THC_0259	3	THAP2	ENSG00000173451	JASPAR2024	0	available	20594	0	no_reference_profile
+primary	THC_0259	3	THAP2	ENSG00000173451	H12CORE	0	available	20594	0	no_reference_profile
+reference	THC_0261	3	YY1	ENSG00000100811	JASPAR2024	1	repeated_sample		0	repeated_sample
+reference	THC_0261	3	YY1	ENSG00000100811	H12CORE	1	repeated_sample		0	repeated_sample
+primary	THC_0271	3	SNAPC2	ENSG00000104976	JASPAR2024	0	available	1468	0	no_reference_profile
+primary	THC_0271	3	SNAPC2	ENSG00000104976	H12CORE	0	available	1468	0	no_reference_profile
+primary	THC_0273	3	SP110	ENSG00000135899	JASPAR2024	0	available	95	0	no_reference_profile
+primary	THC_0273	3	SP110	ENSG00000135899	H12CORE	0	available	95	0	no_reference_profile
+primary	THC_0274	3	ZNF609	ENSG00000180357	JASPAR2024	0	available	145	0	no_reference_profile
+primary	THC_0274	3	ZNF609	ENSG00000180357	H12CORE	0	available	145	0	no_reference_profile
+primary	THC_0275	3	ARID2	ENSG00000189079	JASPAR2024	0	available	13670	0	no_reference_profile
+primary	THC_0275	3	ARID2	ENSG00000189079	H12CORE	0	available	13670	0	no_reference_profile
+primary	THC_0276	3	CPXCR1	ENSG00000147183	JASPAR2024	0	available	2314	0	no_reference_profile
+primary	THC_0276	3	CPXCR1	ENSG00000147183	H12CORE	0	available	2314	0	no_reference_profile
+primary	THC_0278	3	ZBED5	ENSG00000236287	JASPAR2024	0	repeat_prep		0	repeat_prep
+primary	THC_0278	3	ZBED5	ENSG00000236287	H12CORE	1	repeat_prep		0	repeat_prep
+primary	THC_0279	3	ZNF428	ENSG00000131116	JASPAR2024	0	repeat_prep		0	repeat_prep
+primary	THC_0279	3	ZNF428	ENSG00000131116	H12CORE	0	repeat_prep		0	repeat_prep
+primary	THC_0280	3	ZNF428	ENSG00000131116	JASPAR2024	0	repeat_prep		0	repeat_prep
+primary	THC_0280	3	ZNF428	ENSG00000131116	H12CORE	0	repeat_prep		0	repeat_prep
+primary	THC_0282	3	TIGD3	ENSG00000173825	JASPAR2024	0	repeat_prep		0	repeat_prep
+primary	THC_0282	3	TIGD3	ENSG00000173825	H12CORE	0	repeat_prep		0	repeat_prep
+primary	THC_0283	4	NCOA1	ENSG00000084676	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0283	4	NCOA1	ENSG00000084676	H12CORE	0	technical_only		0	technical_only
+primary	THC_0284	4	ZNF233	ENSG00000159915	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0284	4	ZNF233	ENSG00000159915	H12CORE	0	technical_only		0	technical_only
+primary	THC_0285	4	ZFPM2	ENSG00000169946	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0285	4	ZFPM2	ENSG00000169946	H12CORE	0	technical_only		0	technical_only
+primary	THC_0286	4	ZNF385C	ENSG00000187595	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0286	4	ZNF385C	ENSG00000187595	H12CORE	0	technical_only		0	technical_only
+primary	THC_0287	4	ZUP1	ENSG00000153975	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0287	4	ZUP1	ENSG00000153975	H12CORE	0	technical_only		0	technical_only
+primary	THC_0288	4	HMG20A	ENSG00000140382	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0288	4	HMG20A	ENSG00000140382	H12CORE	0	technical_only		0	technical_only
+primary	THC_0289	4	TMF1	ENSG00000144747	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0289	4	TMF1	ENSG00000144747	H12CORE	0	technical_only		0	technical_only
+primary	THC_0290	4	RBSN	ENSG00000131381	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0290	4	RBSN	ENSG00000131381	H12CORE	0	technical_only		0	technical_only
+primary	THC_0291	4	CASZ1	ENSG00000130940	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0291	4	CASZ1	ENSG00000130940	H12CORE	0	technical_only		0	technical_only
+primary	THC_0292	4	ZNF234	ENSG00000263002	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0292	4	ZNF234	ENSG00000263002	H12CORE	0	technical_only		0	technical_only
+primary	THC_0293	4	ZMAT1	ENSG00000166432	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0293	4	ZMAT1	ENSG00000166432	H12CORE	0	technical_only		0	technical_only
+primary	THC_0294	4	ZNF395	ENSG00000186918	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0294	4	ZNF395	ENSG00000186918	H12CORE	0	technical_only		0	technical_only
+primary	THC_0295	4	ZXDA	ENSG00000198205	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0295	4	ZXDA	ENSG00000198205	H12CORE	0	technical_only		0	technical_only
+primary	THC_0296	4	HMGN3	ENSG00000118418	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0296	4	HMGN3	ENSG00000118418	H12CORE	0	technical_only		0	technical_only
+primary	THC_0297	4	TSC22D1	ENSG00000102804	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0297	4	TSC22D1	ENSG00000102804	H12CORE	0	technical_only		0	technical_only
+primary	THC_0298	4	RLF	ENSG00000117000	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0298	4	RLF	ENSG00000117000	H12CORE	0	technical_only		0	technical_only
+primary	THC_0299	4	CPXCR1	ENSG00000147183	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0299	4	CPXCR1	ENSG00000147183	H12CORE	0	technical_only		0	technical_only
+primary	THC_0300	4	ZNF251	ENSG00000198169	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0300	4	ZNF251	ENSG00000198169	H12CORE	1	technical_only		0	technical_only
+primary	THC_0301	4	ZMAT4	ENSG00000165061	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0301	4	ZMAT4	ENSG00000165061	H12CORE	0	technical_only		0	technical_only
+primary	THC_0302	4	ZNF470	ENSG00000197016	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0302	4	ZNF470	ENSG00000197016	H12CORE	0	technical_only		0	technical_only
+primary	THC_0303	4	ZXDC	ENSG00000070476	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0303	4	ZXDC	ENSG00000070476	H12CORE	0	technical_only		0	technical_only
+primary	THC_0304	4	ADNP	ENSG00000101126	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0304	4	ADNP	ENSG00000101126	H12CORE	0	technical_only		0	technical_only
+reference	THC_0305	4	YY1	ENSG00000100811	JASPAR2024	1	technical_only		0	technical_only
+reference	THC_0305	4	YY1	ENSG00000100811	H12CORE	1	technical_only		0	technical_only
+primary	THC_0306	4	NCOA1	ENSG00000084676	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0306	4	NCOA1	ENSG00000084676	H12CORE	0	technical_only		0	technical_only
+primary	THC_0307	4	PRDM5	ENSG00000138738	JASPAR2024	1	technical_only		0	technical_only
+primary	THC_0307	4	PRDM5	ENSG00000138738	H12CORE	1	technical_only		0	technical_only
+primary	THC_0308	4	ZNF275	ENSG00000063587	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0308	4	ZNF275	ENSG00000063587	H12CORE	0	technical_only		0	technical_only
+primary	THC_0309	4	ZNF107	ENSG00000196247	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0309	4	ZNF107	ENSG00000196247	H12CORE	0	technical_only		0	technical_only
+primary	THC_0310	4	ZNF471	ENSG00000196263	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0310	4	ZNF471	ENSG00000196263	H12CORE	0	technical_only		0	technical_only
+primary	THC_0311	4	MBNL2	ENSG00000139793	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0311	4	MBNL2	ENSG00000139793	H12CORE	1	technical_only		0	technical_only
+primary	THC_0312	4	LEUTX	ENSG00000213921	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0312	4	LEUTX	ENSG00000213921	H12CORE	0	technical_only		0	technical_only
+reference	THC_0313	4	CTCF	ENSG00000102974	JASPAR2024	1	technical_only		0	technical_only
+reference	THC_0313	4	CTCF	ENSG00000102974	H12CORE	1	technical_only		0	technical_only
+primary	THC_0314	4	SALL3	ENSG00000256463	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0314	4	SALL3	ENSG00000256463	H12CORE	0	technical_only		0	technical_only
+primary	THC_0315	4	PRDM8	ENSG00000152784	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0315	4	PRDM8	ENSG00000152784	H12CORE	0	technical_only		0	technical_only
+primary	THC_0316	4	ZNF280B	ENSG00000275004	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0316	4	ZNF280B	ENSG00000275004	H12CORE	0	technical_only		0	technical_only
+primary	THC_0317	4	ZNF14	ENSG00000105708	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0317	4	ZNF14	ENSG00000105708	H12CORE	0	technical_only		0	technical_only
+primary	THC_0318	4	ZNF474	ENSG00000164185	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0318	4	ZNF474	ENSG00000164185	H12CORE	0	technical_only		0	technical_only
+primary	THC_0319	4	KDM2A	ENSG00000173120	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0319	4	KDM2A	ENSG00000173120	H12CORE	0	technical_only		0	technical_only
+primary	THC_0320	4	MKX	ENSG00000150051	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0320	4	MKX	ENSG00000150051	H12CORE	0	technical_only		0	technical_only
+primary	THC_0322	4	SLC2A4RG	ENSG00000125520	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0322	4	SLC2A4RG	ENSG00000125520	H12CORE	0	technical_only		0	technical_only
+primary	THC_0323	4	PRMT3	ENSG00000185238	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0323	4	PRMT3	ENSG00000185238	H12CORE	0	technical_only		0	technical_only
+primary	THC_0324	4	ZNF280D	ENSG00000137871	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0324	4	ZNF280D	ENSG00000137871	H12CORE	0	technical_only		0	technical_only
+primary	THC_0325	4	ZNF142	ENSG00000115568	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0325	4	ZNF142	ENSG00000115568	H12CORE	0	technical_only		0	technical_only
+primary	THC_0326	4	ZNF48	ENSG00000180035	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0326	4	ZNF48	ENSG00000180035	H12CORE	0	technical_only		0	technical_only
+primary	THC_0327	4	DMRTB1	ENSG00000143006	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0327	4	DMRTB1	ENSG00000143006	H12CORE	1	technical_only		0	technical_only
+primary	THC_0328	4	NANOGNB	ENSG00000205857	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0328	4	NANOGNB	ENSG00000205857	H12CORE	0	technical_only		0	technical_only
+primary	THC_0329	4	ARID2	ENSG00000189079	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0329	4	ARID2	ENSG00000189079	H12CORE	0	technical_only		0	technical_only
+primary	THC_0330	4	ZFAT	ENSG00000066827	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0330	4	ZFAT	ENSG00000066827	H12CORE	0	technical_only		0	technical_only
+primary	THC_0331	4	RBSN	ENSG00000131381	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0331	4	RBSN	ENSG00000131381	H12CORE	0	technical_only		0	technical_only
+primary	THC_0332	4	ZNF280D	ENSG00000137871	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0332	4	ZNF280D	ENSG00000137871	H12CORE	0	technical_only		0	technical_only
+primary	THC_0333	4	ZNF160	ENSG00000170949	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0333	4	ZNF160	ENSG00000170949	H12CORE	1	technical_only		0	technical_only
+primary	THC_0334	4	ZNF493	ENSG00000196268	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0334	4	ZNF493	ENSG00000196268	H12CORE	0	technical_only		0	technical_only
+primary	THC_0335	4	FLYWCH1	ENSG00000059122	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0335	4	FLYWCH1	ENSG00000059122	H12CORE	0	technical_only		0	technical_only
+primary	THC_0336	4	TPRX1	ENSG00000178928	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0336	4	TPRX1	ENSG00000178928	H12CORE	0	technical_only		0	technical_only
+primary	THC_0337	4	NCOA1	ENSG00000084676	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0337	4	NCOA1	ENSG00000084676	H12CORE	0	technical_only		0	technical_only
+primary	THC_0338	4	ZFPM1	ENSG00000179588	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0338	4	ZFPM1	ENSG00000179588	H12CORE	0	technical_only		0	technical_only
+primary	THC_0339	4	RLF	ENSG00000117000	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0339	4	RLF	ENSG00000117000	H12CORE	0	technical_only		0	technical_only
+primary	THC_0340	4	ZNF347	ENSG00000197937	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0340	4	ZNF347	ENSG00000197937	H12CORE	0	technical_only		0	technical_only
+primary	THC_0341	4	ZNF20	ENSG00000132010	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0341	4	ZNF20	ENSG00000132010	H12CORE	0	technical_only		0	technical_only
+primary	THC_0342	4	ZNF497	ENSG00000174586	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0342	4	ZNF497	ENSG00000174586	H12CORE	0	technical_only		0	technical_only
+primary	THC_0343	4	GATAD2B	ENSG00000143614	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0343	4	GATAD2B	ENSG00000143614	H12CORE	0	technical_only		0	technical_only
+primary	THC_0344	4	ZHX2	ENSG00000178764	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0344	4	ZHX2	ENSG00000178764	H12CORE	0	technical_only		0	technical_only
+primary	THC_0345	4	SOHLH1	ENSG00000165643	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0345	4	SOHLH1	ENSG00000165643	H12CORE	0	technical_only		0	technical_only
+primary	THC_0346	4	ZFPM2	ENSG00000169946	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0346	4	ZFPM2	ENSG00000169946	H12CORE	0	technical_only		0	technical_only
+primary	THC_0347	4	SALL3	ENSG00000256463	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0347	4	SALL3	ENSG00000256463	H12CORE	0	technical_only		0	technical_only
+primary	THC_0348	4	ZNF358	ENSG00000198816	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0348	4	ZNF358	ENSG00000198816	H12CORE	0	technical_only		0	technical_only
+primary	THC_0349	4	ZNF14	ENSG00000105708	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0349	4	ZNF14	ENSG00000105708	H12CORE	0	technical_only		0	technical_only
+primary	THC_0350	4	ZNF507	ENSG00000168813	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0350	4	ZNF507	ENSG00000168813	H12CORE	0	technical_only		0	technical_only
+primary	THC_0351	4	ZGLP1	ENSG00000220201	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0351	4	ZGLP1	ENSG00000220201	H12CORE	0	technical_only		0	technical_only
+primary	THC_0352	4	ZHX3	ENSG00000174306	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0352	4	ZHX3	ENSG00000174306	H12CORE	0	technical_only		0	technical_only
+primary	THC_0353	4	CASZ1	ENSG00000130940	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0353	4	CASZ1	ENSG00000130940	H12CORE	0	technical_only		0	technical_only
+primary	THC_0354	4	ZMAT1	ENSG00000166432	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0354	4	ZMAT1	ENSG00000166432	H12CORE	0	technical_only		0	technical_only
+primary	THC_0355	4	SLC2A4RG	ENSG00000125520	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0355	4	SLC2A4RG	ENSG00000125520	H12CORE	0	technical_only		0	technical_only
+primary	THC_0356	4	ZNF385A	ENSG00000161642	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0356	4	ZNF385A	ENSG00000161642	H12CORE	0	technical_only		0	technical_only
+primary	THC_0357	4	ZNF226	ENSG00000167380	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0357	4	ZNF226	ENSG00000167380	H12CORE	0	technical_only		0	technical_only
+primary	THC_0358	4	ZNF510	ENSG00000081386	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0358	4	ZNF510	ENSG00000081386	H12CORE	1	technical_only		0	technical_only
+primary	THC_0359	4	GRHL3	ENSG00000158055	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0359	4	GRHL3	ENSG00000158055	H12CORE	0	technical_only		0	technical_only
+primary	THC_0360	4	SON	ENSG00000159140	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0360	4	SON	ENSG00000159140	H12CORE	0	technical_only		0	technical_only
+primary	THC_0361	4	PRDM5	ENSG00000138738	JASPAR2024	1	technical_only		0	technical_only
+primary	THC_0361	4	PRDM5	ENSG00000138738	H12CORE	1	technical_only		0	technical_only
+primary	THC_0362	4	ZMAT4	ENSG00000165061	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0362	4	ZMAT4	ENSG00000165061	H12CORE	0	technical_only		0	technical_only
+primary	THC_0363	4	ZFAT	ENSG00000066827	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0363	4	ZFAT	ENSG00000066827	H12CORE	0	technical_only		0	technical_only
+primary	THC_0364	4	ZNF362	ENSG00000160094	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0364	4	ZNF362	ENSG00000160094	H12CORE	1	technical_only		0	technical_only
+primary	THC_0365	4	ZNF229	ENSG00000278318	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0365	4	ZNF229	ENSG00000278318	H12CORE	0	technical_only		0	technical_only
+primary	THC_0366	4	ZNF516	ENSG00000101493	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0366	4	ZNF516	ENSG00000101493	H12CORE	0	technical_only		0	technical_only
+primary	THC_0367	4	GTF2IRD2	ENSG00000196275	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0367	4	GTF2IRD2	ENSG00000196275	H12CORE	0	technical_only		0	technical_only
+primary	THC_0368	4	TCF20	ENSG00000100207	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0368	4	TCF20	ENSG00000100207	H12CORE	0	technical_only		0	technical_only
+primary	THC_0369	4	PRMT3	ENSG00000185238	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0369	4	PRMT3	ENSG00000185238	H12CORE	0	technical_only		0	technical_only
+primary	THC_0370	4	ZNF107	ENSG00000196247	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0370	4	ZNF107	ENSG00000196247	H12CORE	0	technical_only		0	technical_only
+primary	THC_0371	4	ZFPM1	ENSG00000179588	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0371	4	ZFPM1	ENSG00000179588	H12CORE	0	technical_only		0	technical_only
+primary	THC_0372	4	ZNF385B	ENSG00000144331	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0372	4	ZNF385B	ENSG00000144331	H12CORE	0	technical_only		0	technical_only
+primary	THC_0373	4	ZNF230	ENSG00000159882	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0373	4	ZNF230	ENSG00000159882	H12CORE	0	technical_only		0	technical_only
+primary	THC_0374	4	ZNF609	ENSG00000180357	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0374	4	ZNF609	ENSG00000180357	H12CORE	0	technical_only		0	technical_only
+primary	THC_0375	4	GTF2IRD2B	ENSG00000174428	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0375	4	GTF2IRD2B	ENSG00000174428	H12CORE	0	technical_only		0	technical_only
+primary	THC_0376	4	TET2	ENSG00000168769	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0376	4	TET2	ENSG00000168769	H12CORE	0	technical_only		0	technical_only
+primary	THC_0377	4	PRDM8	ENSG00000152784	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0377	4	PRDM8	ENSG00000152784	H12CORE	0	technical_only		0	technical_only
+primary	THC_0378	4	ZNF14	ENSG00000105708	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0378	4	ZNF14	ENSG00000105708	H12CORE	0	technical_only		0	technical_only
+primary	THC_0379	4	ZNF142	ENSG00000115568	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0379	4	ZNF142	ENSG00000115568	H12CORE	0	technical_only		0	technical_only
+primary	THC_0380	4	ZNF280D	ENSG00000137871	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0380	4	ZNF280D	ENSG00000137871	H12CORE	0	technical_only		0	technical_only
+primary	THC_0381	4	ZNF48	ENSG00000180035	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0381	4	ZNF48	ENSG00000180035	H12CORE	0	technical_only		0	technical_only
+primary	THC_0382	4	DMRTB1	ENSG00000143006	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0382	4	DMRTB1	ENSG00000143006	H12CORE	1	technical_only		0	technical_only
+primary	THC_0383	4	NANOGNB	ENSG00000205857	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0383	4	NANOGNB	ENSG00000205857	H12CORE	0	technical_only		0	technical_only
+primary	THC_0385	4	NCOA1	ENSG00000084676	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0385	4	NCOA1	ENSG00000084676	H12CORE	0	technical_only		0	technical_only
+primary	THC_0387	4	ZNF160	ENSG00000170949	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0387	4	ZNF160	ENSG00000170949	H12CORE	1	technical_only		0	technical_only
+primary	THC_0388	4	ZNF326	ENSG00000162664	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0388	4	ZNF326	ENSG00000162664	H12CORE	0	technical_only		0	technical_only
+primary	THC_0389	4	ZNF493	ENSG00000196268	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0389	4	ZNF493	ENSG00000196268	H12CORE	0	technical_only		0	technical_only
+primary	THC_0390	4	FLYWCH1	ENSG00000059122	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0390	4	FLYWCH1	ENSG00000059122	H12CORE	0	technical_only		0	technical_only
+primary	THC_0391	4	TPRX1	ENSG00000178928	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0391	4	TPRX1	ENSG00000178928	H12CORE	0	technical_only		0	technical_only
+primary	THC_0393	4	NCOA1	ENSG00000084676	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0393	4	NCOA1	ENSG00000084676	H12CORE	0	technical_only		0	technical_only
+primary	THC_0395	4	ZNF20	ENSG00000132010	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0395	4	ZNF20	ENSG00000132010	H12CORE	0	technical_only		0	technical_only
+primary	THC_0396	4	ZNF347	ENSG00000197937	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0396	4	ZNF347	ENSG00000197937	H12CORE	0	technical_only		0	technical_only
+primary	THC_0397	4	ZNF497	ENSG00000174586	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0397	4	ZNF497	ENSG00000174586	H12CORE	0	technical_only		0	technical_only
+primary	THC_0398	4	GATAD2B	ENSG00000143614	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0398	4	GATAD2B	ENSG00000143614	H12CORE	0	technical_only		0	technical_only
+primary	THC_0399	4	ZHX2	ENSG00000178764	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0399	4	ZHX2	ENSG00000178764	H12CORE	0	technical_only		0	technical_only
+primary	THC_0401	4	NCOA2	ENSG00000140396	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0401	4	NCOA2	ENSG00000140396	H12CORE	0	technical_only		0	technical_only
+primary	THC_0402	4	KDM5B	ENSG00000117139	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0402	4	KDM5B	ENSG00000117139	H12CORE	0	technical_only		0	technical_only
+primary	THC_0403	4	KDM5B	ENSG00000117139	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0403	4	KDM5B	ENSG00000117139	H12CORE	0	technical_only		0	technical_only
+primary	THC_0404	4	ZNF358	ENSG00000198816	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0404	4	ZNF358	ENSG00000198816	H12CORE	0	technical_only		0	technical_only
+primary	THC_0405	4	ZNF507	ENSG00000168813	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0405	4	ZNF507	ENSG00000168813	H12CORE	0	technical_only		0	technical_only
+primary	THC_0406	4	ZGLP1	ENSG00000220201	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0406	4	ZGLP1	ENSG00000220201	H12CORE	0	technical_only		0	technical_only
+primary	THC_0407	4	ZHX3	ENSG00000174306	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0407	4	ZHX3	ENSG00000174306	H12CORE	0	technical_only		0	technical_only
+primary	THC_0409	4	ARID2	ENSG00000189079	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0409	4	ARID2	ENSG00000189079	H12CORE	0	technical_only		0	technical_only
+primary	THC_0410	4	ZNF226	ENSG00000167380	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0410	4	ZNF226	ENSG00000167380	H12CORE	0	technical_only		0	technical_only
+primary	THC_0411	4	ZNF362	ENSG00000160094	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0411	4	ZNF362	ENSG00000160094	H12CORE	1	technical_only		0	technical_only
+primary	THC_0412	4	ZNF510	ENSG00000081386	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0412	4	ZNF510	ENSG00000081386	H12CORE	1	technical_only		0	technical_only
+primary	THC_0413	4	GRHL3	ENSG00000158055	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0413	4	GRHL3	ENSG00000158055	H12CORE	0	technical_only		0	technical_only
+primary	THC_0414	4	SON	ENSG00000159140	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0414	4	SON	ENSG00000159140	H12CORE	0	technical_only		0	technical_only
+primary	THC_0416	4	ZNF750	ENSG00000141579	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0416	4	ZNF750	ENSG00000141579	H12CORE	0	technical_only		0	technical_only
+primary	THC_0417	4	ZNF229	ENSG00000278318	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0417	4	ZNF229	ENSG00000278318	H12CORE	0	technical_only		0	technical_only
+primary	THC_0418	4	ZNF385A	ENSG00000161642	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0418	4	ZNF385A	ENSG00000161642	H12CORE	0	technical_only		0	technical_only
+primary	THC_0419	4	ZNF516	ENSG00000101493	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0419	4	ZNF516	ENSG00000101493	H12CORE	0	technical_only		0	technical_only
+primary	THC_0420	4	GTF2IRD2	ENSG00000196275	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0420	4	GTF2IRD2	ENSG00000196275	H12CORE	0	technical_only		0	technical_only
+primary	THC_0421	4	TCF20	ENSG00000100207	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0421	4	TCF20	ENSG00000100207	H12CORE	0	technical_only		0	technical_only
+primary	THC_0423	4	ZNF609	ENSG00000180357	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0423	4	ZNF609	ENSG00000180357	H12CORE	0	technical_only		0	technical_only
+primary	THC_0424	4	ZNF230	ENSG00000159882	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0424	4	ZNF230	ENSG00000159882	H12CORE	0	technical_only		0	technical_only
+primary	THC_0425	4	ZNF385B	ENSG00000144331	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0425	4	ZNF385B	ENSG00000144331	H12CORE	0	technical_only		0	technical_only
+primary	THC_0426	4	ZNF609	ENSG00000180357	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0426	4	ZNF609	ENSG00000180357	H12CORE	0	technical_only		0	technical_only
+primary	THC_0427	4	GTF2IRD2B	ENSG00000174428	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0427	4	GTF2IRD2B	ENSG00000174428	H12CORE	0	technical_only		0	technical_only
+primary	THC_0428	4	TET2	ENSG00000168769	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0428	4	TET2	ENSG00000168769	H12CORE	0	technical_only		0	technical_only
+primary	THC_0430	4	AKNA	ENSG00000106948	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0430	4	AKNA	ENSG00000106948	H12CORE	0	technical_only		0	technical_only
+primary	THC_0431	4	ZNF233	ENSG00000159915	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0431	4	ZNF233	ENSG00000159915	H12CORE	0	technical_only		0	technical_only
+primary	THC_0432	4	ZNF385C	ENSG00000187595	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0432	4	ZNF385C	ENSG00000187595	H12CORE	0	technical_only		0	technical_only
+primary	THC_0433	4	ZUP1	ENSG00000153975	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0433	4	ZUP1	ENSG00000153975	H12CORE	0	technical_only		0	technical_only
+primary	THC_0434	4	HMG20A	ENSG00000140382	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0434	4	HMG20A	ENSG00000140382	H12CORE	0	technical_only		0	technical_only
+primary	THC_0435	4	TMF1	ENSG00000144747	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0435	4	TMF1	ENSG00000144747	H12CORE	0	technical_only		0	technical_only
+primary	THC_0437	4	JRK	ENSG00000234616	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0437	4	JRK	ENSG00000234616	H12CORE	0	technical_only		0	technical_only
+primary	THC_0438	4	ZNF234	ENSG00000263002	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0438	4	ZNF234	ENSG00000263002	H12CORE	0	technical_only		0	technical_only
+primary	THC_0439	4	ZNF395	ENSG00000186918	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0439	4	ZNF395	ENSG00000186918	H12CORE	0	technical_only		0	technical_only
+primary	THC_0440	4	ZXDA	ENSG00000198205	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0440	4	ZXDA	ENSG00000198205	H12CORE	0	technical_only		0	technical_only
+primary	THC_0441	4	HMGN3	ENSG00000118418	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0441	4	HMGN3	ENSG00000118418	H12CORE	0	technical_only		0	technical_only
+primary	THC_0442	4	TSC22D1	ENSG00000102804	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0442	4	TSC22D1	ENSG00000102804	H12CORE	0	technical_only		0	technical_only
+primary	THC_0444	4	CAMTA2	ENSG00000108509	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0444	4	CAMTA2	ENSG00000108509	H12CORE	0	technical_only		0	technical_only
+primary	THC_0445	4	ZNF251	ENSG00000198169	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0445	4	ZNF251	ENSG00000198169	H12CORE	1	technical_only		0	technical_only
+primary	THC_0446	4	ZNF470	ENSG00000197016	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0446	4	ZNF470	ENSG00000197016	H12CORE	0	technical_only		0	technical_only
+primary	THC_0447	4	ZXDC	ENSG00000070476	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0447	4	ZXDC	ENSG00000070476	H12CORE	0	technical_only		0	technical_only
+primary	THC_0448	4	ADNP	ENSG00000101126	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0448	4	ADNP	ENSG00000101126	H12CORE	0	technical_only		0	technical_only
+reference	THC_0449	4	YY1	ENSG00000100811	JASPAR2024	1	technical_only		0	technical_only
+reference	THC_0449	4	YY1	ENSG00000100811	H12CORE	1	technical_only		0	technical_only
+primary	THC_0451	4	ZNF827	ENSG00000151612	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0451	4	ZNF827	ENSG00000151612	H12CORE	0	technical_only		0	technical_only
+primary	THC_0452	4	ZNF275	ENSG00000063587	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0452	4	ZNF275	ENSG00000063587	H12CORE	0	technical_only		0	technical_only
+primary	THC_0453	4	ZNF471	ENSG00000196263	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0453	4	ZNF471	ENSG00000196263	H12CORE	0	technical_only		0	technical_only
+primary	THC_0454	4	MBNL2	ENSG00000139793	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0454	4	MBNL2	ENSG00000139793	H12CORE	1	technical_only		0	technical_only
+primary	THC_0455	4	LEUTX	ENSG00000213921	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0455	4	LEUTX	ENSG00000213921	H12CORE	0	technical_only		0	technical_only
+reference	THC_0456	4	CTCF	ENSG00000102974	JASPAR2024	1	technical_only		0	technical_only
+reference	THC_0456	4	CTCF	ENSG00000102974	H12CORE	1	technical_only		0	technical_only
+primary	THC_0458	4	POGK	ENSG00000143157	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0458	4	POGK	ENSG00000143157	H12CORE	0	technical_only		0	technical_only
+primary	THC_0459	4	ZNF280B	ENSG00000275004	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0459	4	ZNF280B	ENSG00000275004	H12CORE	0	technical_only		0	technical_only
+primary	THC_0460	4	ZNF474	ENSG00000164185	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0460	4	ZNF474	ENSG00000164185	H12CORE	0	technical_only		0	technical_only
+primary	THC_0461	4	KDM2A	ENSG00000173120	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0461	4	KDM2A	ENSG00000173120	H12CORE	0	technical_only		0	technical_only
+primary	THC_0462	4	MKX	ENSG00000150051	JASPAR2024	0	technical_only		0	technical_only
+primary	THC_0462	4	MKX	ENSG00000150051	H12CORE	0	technical_only		0	technical_only
+primary	THC_0466	5	ZNF578	ENSG00000258405	JASPAR2024	0	available	554	0	no_reference_profile
+primary	THC_0466	5	ZNF578	ENSG00000258405	H12CORE	1	available	554	554	scan
+primary	THC_0467	5	PRR12	ENSG00000126464	JASPAR2024	0	available	31063	0	no_reference_profile
+primary	THC_0467	5	PRR12	ENSG00000126464	H12CORE	0	available	31063	0	no_reference_profile
+primary	THC_0468	5	NCOA3	ENSG00000124151	JASPAR2024	0	available	1	0	no_reference_profile
+primary	THC_0468	5	NCOA3	ENSG00000124151	H12CORE	0	available	1	0	no_reference_profile
+primary	THC_0469	5	CREB3L3	ENSG00000060566	JASPAR2024	0	available	3	0	no_reference_profile
+primary	THC_0469	5	CREB3L3	ENSG00000060566	H12CORE	0	available	3	0	no_reference_profile
+primary	THC_0470	5	FAM170A	ENSG00000164334	JASPAR2024	0	available	10	0	no_reference_profile
+primary	THC_0470	5	FAM170A	ENSG00000164334	H12CORE	0	available	10	0	no_reference_profile
+primary	THC_0471	5	JAZF1	ENSG00000153814	JASPAR2024	0	available	6414	0	no_reference_profile
+primary	THC_0471	5	JAZF1	ENSG00000153814	H12CORE	0	available	6414	0	no_reference_profile
+primary	THC_0472	5	L3MBTL4	ENSG00000154655	JASPAR2024	0	available	8263	0	no_reference_profile
+primary	THC_0472	5	L3MBTL4	ENSG00000154655	H12CORE	0	available	8263	0	no_reference_profile
+primary	THC_0473	5	PRDM2	ENSG00000116731	JASPAR2024	0	available	20872	0	no_reference_profile
+primary	THC_0473	5	PRDM2	ENSG00000116731	H12CORE	0	available	20872	0	no_reference_profile
+primary	THC_0474	5	ZFP91	ENSG00000186660	JASPAR2024	0	no_file		0	no_file
+primary	THC_0474	5	ZFP91	ENSG00000186660	H12CORE	1	no_file		0	no_file
+primary	THC_0475	5	ZNF131	ENSG00000172262	JASPAR2024	0	no_file		0	no_file
+primary	THC_0475	5	ZNF131	ENSG00000172262	H12CORE	0	no_file		0	no_file
+primary	THC_0476	5	ZNF335	ENSG00000198026	JASPAR2024	0	available	19662	0	no_reference_profile
+primary	THC_0476	5	ZNF335	ENSG00000198026	H12CORE	1	available	19662	19662	scan
+primary	THC_0477	5	ZNF518B	ENSG00000178163	JASPAR2024	0	available	3	0	no_reference_profile
+primary	THC_0477	5	ZNF518B	ENSG00000178163	H12CORE	0	available	3	0	no_reference_profile
+primary	THC_0478	5	ZNF526	ENSG00000167625	JASPAR2024	0	available	3952	0	no_reference_profile
+primary	THC_0478	5	ZNF526	ENSG00000167625	H12CORE	0	available	3952	0	no_reference_profile
+primary	THC_0480	5	ZNF568	ENSG00000198453	JASPAR2024	0	available	5	0	no_reference_profile
+primary	THC_0480	5	ZNF568	ENSG00000198453	H12CORE	0	available	5	0	no_reference_profile
+primary	THC_0481	5	ZNF57	ENSG00000171970	JASPAR2024	0	available	2284	0	no_reference_profile
+primary	THC_0481	5	ZNF57	ENSG00000171970	H12CORE	0	available	2284	0	no_reference_profile
+primary	THC_0482	5	ZNF578	ENSG00000258405	JASPAR2024	0	repeated_sample		0	repeated_sample
+primary	THC_0482	5	ZNF578	ENSG00000258405	H12CORE	1	repeated_sample		0	repeated_sample
+primary	THC_0483	5	ZNF587B	ENSG00000269343	JASPAR2024	0	available	5	0	no_reference_profile
+primary	THC_0483	5	ZNF587B	ENSG00000269343	H12CORE	0	available	5	0	no_reference_profile
+primary	THC_0484	5	ZNF598	ENSG00000167962	JASPAR2024	0	available	1	0	no_reference_profile
+primary	THC_0484	5	ZNF598	ENSG00000167962	H12CORE	0	available	1	0	no_reference_profile
+primary	THC_0485	5	ZNF618	ENSG00000157657	JASPAR2024	0	available	1077	0	no_reference_profile
+primary	THC_0485	5	ZNF618	ENSG00000157657	H12CORE	0	available	1077	0	no_reference_profile
+primary	THC_0486	5	ZNF630	ENSG00000221994	JASPAR2024	0	available	4	0	no_reference_profile
+primary	THC_0486	5	ZNF630	ENSG00000221994	H12CORE	0	available	4	0	no_reference_profile
+primary	THC_0487	5	ZNF644	ENSG00000122482	JASPAR2024	0	available	11	0	no_reference_profile
+primary	THC_0487	5	ZNF644	ENSG00000122482	H12CORE	0	available	11	0	no_reference_profile
+primary	THC_0488	5	ZNF654	ENSG00000175105	JASPAR2024	0	available	48230	0	no_reference_profile
+primary	THC_0488	5	ZNF654	ENSG00000175105	H12CORE	0	available	48230	0	no_reference_profile
+primary	THC_0489	5	ZNF665	ENSG00000197497	JASPAR2024	0	available	242	0	no_reference_profile
+primary	THC_0489	5	ZNF665	ENSG00000197497	H12CORE	0	available	242	0	no_reference_profile
+primary	THC_0490	5	ZNF672	ENSG00000171161	JASPAR2024	0	available	49	0	no_reference_profile
+primary	THC_0490	5	ZNF672	ENSG00000171161	H12CORE	0	available	49	0	no_reference_profile
+primary	THC_0491	5	ZNF678	ENSG00000181450	JASPAR2024	0	available	359	0	no_reference_profile
+primary	THC_0491	5	ZNF678	ENSG00000181450	H12CORE	0	available	359	0	no_reference_profile
+primary	THC_0492	5	ZNF687	ENSG00000143373	JASPAR2024	0	available	38068	0	no_reference_profile
+primary	THC_0492	5	ZNF687	ENSG00000143373	H12CORE	0	available	38068	0	no_reference_profile
+primary	THC_0493	5	ZNF689	ENSG00000156853	JASPAR2024	0	available	543	0	no_reference_profile
+primary	THC_0493	5	ZNF689	ENSG00000156853	H12CORE	0	available	543	0	no_reference_profile
+primary	THC_0494	5	ZNF699	ENSG00000196110	JASPAR2024	0	available	14465	0	no_reference_profile
+primary	THC_0494	5	ZNF699	ENSG00000196110	H12CORE	0	available	14465	0	no_reference_profile
+primary	THC_0495	5	ZNF703	ENSG00000183779	JASPAR2024	0	available	75	0	no_reference_profile
+primary	THC_0495	5	ZNF703	ENSG00000183779	H12CORE	0	available	75	0	no_reference_profile
+primary	THC_0496	5	ZNF709	ENSG00000242852	JASPAR2024	0	available	114	0	no_reference_profile
+primary	THC_0496	5	ZNF709	ENSG00000242852	H12CORE	0	available	114	0	no_reference_profile
+primary	THC_0497	5	ZNF721	ENSG00000182903	JASPAR2024	0	available	4399	0	no_reference_profile
+primary	THC_0497	5	ZNF721	ENSG00000182903	H12CORE	0	available	4399	0	no_reference_profile
+primary	THC_0498	5	ZNF726	ENSG00000213967	JASPAR2024	0	available	430	0	no_reference_profile
+primary	THC_0498	5	ZNF726	ENSG00000213967	H12CORE	0	available	430	0	no_reference_profile
+primary	THC_0499	5	ZNF732	ENSG00000186777	JASPAR2024	0	available	5204	0	no_reference_profile
+primary	THC_0499	5	ZNF732	ENSG00000186777	H12CORE	0	available	5204	0	no_reference_profile
+primary	THC_0500	5	ZNF763	ENSG00000197054	JASPAR2024	0	available	0	0	empty
+primary	THC_0500	5	ZNF763	ENSG00000197054	H12CORE	0	available	0	0	empty
+primary	THC_0501	5	ZNF773	ENSG00000152439	JASPAR2024	0	available	198	0	no_reference_profile
+primary	THC_0501	5	ZNF773	ENSG00000152439	H12CORE	0	available	198	0	no_reference_profile
+primary	THC_0502	5	ZNF780B	ENSG00000128000	JASPAR2024	0	available	6901	0	no_reference_profile
+primary	THC_0502	5	ZNF780B	ENSG00000128000	H12CORE	0	available	6901	0	no_reference_profile
+primary	THC_0503	5	ZNF700	ENSG00000196757	JASPAR2024	0	available	6	0	no_reference_profile
+primary	THC_0503	5	ZNF700	ENSG00000196757	H12CORE	0	available	6	0	no_reference_profile
+primary	THC_0504	5	ZNF646	ENSG00000167395	JASPAR2024	0	available	121	0	no_reference_profile
+primary	THC_0504	5	ZNF646	ENSG00000167395	H12CORE	0	available	121	0	no_reference_profile
+primary	THC_0505	5	ZNF800	ENSG00000048405	JASPAR2024	0	available	64899	0	no_reference_profile
+primary	THC_0505	5	ZNF800	ENSG00000048405	H12CORE	0	available	64899	0	no_reference_profile
+primary	THC_0506	5	ZNF814	ENSG00000204514	JASPAR2024	0	available	389	0	no_reference_profile
+primary	THC_0506	5	ZNF814	ENSG00000204514	H12CORE	0	available	389	0	no_reference_profile
+primary	THC_0507	5	ZNF831	ENSG00000124203	JASPAR2024	0	available	24570	0	no_reference_profile
+primary	THC_0507	5	ZNF831	ENSG00000124203	H12CORE	0	available	24570	0	no_reference_profile
+primary	THC_0508	5	ZNF841	ENSG00000197608	JASPAR2024	0	available	79233	0	no_reference_profile
+primary	THC_0508	5	ZNF841	ENSG00000197608	H12CORE	0	available	79233	0	no_reference_profile
+primary	THC_0509	5	ZNF845	ENSG00000213799	JASPAR2024	0	available	7267	0	no_reference_profile
+primary	THC_0509	5	ZNF845	ENSG00000213799	H12CORE	0	available	7267	0	no_reference_profile
+primary	THC_0510	5	ZNF865	ENSG00000261221	JASPAR2024	0	available	92805	0	no_reference_profile
+primary	THC_0510	5	ZNF865	ENSG00000261221	H12CORE	0	available	92805	0	no_reference_profile
+primary	THC_0511	5	ZGPAT	ENSG00000197114	JASPAR2024	0	available	703	0	no_reference_profile
+primary	THC_0511	5	ZGPAT	ENSG00000197114	H12CORE	0	available	703	0	no_reference_profile
+primary	THC_0512	5	GATAD2A	ENSG00000167491	JASPAR2024	0	available	0	0	empty
+primary	THC_0512	5	GATAD2A	ENSG00000167491	H12CORE	0	available	0	0	empty
+primary	THC_0513	5	HSFX1	ENSG00000171116	JASPAR2024	0	available	0	0	empty
+primary	THC_0513	5	HSFX1	ENSG00000171116	H12CORE	0	available	0	0	empty
+primary	THC_0514	5	MSANTD1	ENSG00000188981	JASPAR2024	0	available	126781	0	no_reference_profile
+primary	THC_0514	5	MSANTD1	ENSG00000188981	H12CORE	0	available	126781	0	no_reference_profile
+primary	THC_0515	5	MBD4	ENSG00000129071	JASPAR2024	0	available	32760	0	no_reference_profile
+primary	THC_0515	5	MBD4	ENSG00000129071	H12CORE	0	available	32760	0	no_reference_profile
+primary	THC_0516	5	PIN1	ENSG00000127445	JASPAR2024	0	available	0	0	empty
+primary	THC_0516	5	PIN1	ENSG00000127445	H12CORE	0	available	0	0	empty
+primary	THC_0517	5	BAZ2B	ENSG00000123636	JASPAR2024	0	available	3	0	no_reference_profile
+primary	THC_0517	5	BAZ2B	ENSG00000123636	H12CORE	0	available	3	0	no_reference_profile
+primary	THC_0518	5	MSANTD4	ENSG00000170903	JASPAR2024	0	available	22147	0	no_reference_profile
+primary	THC_0518	5	MSANTD4	ENSG00000170903	H12CORE	0	available	22147	0	no_reference_profile
+primary	THC_0519	5	MYSM1	ENSG00000162601	JASPAR2024	0	available	123	0	no_reference_profile
+primary	THC_0519	5	MYSM1	ENSG00000162601	H12CORE	0	available	123	0	no_reference_profile
+primary	THC_0520	5	MYRFL	ENSG00000166268	JASPAR2024	0	available	23514	0	no_reference_profile
+primary	THC_0520	5	MYRFL	ENSG00000166268	H12CORE	0	available	23514	0	no_reference_profile
+primary	THC_0521	5	NFX1	ENSG00000086102	JASPAR2024	0	available	0	0	empty
+primary	THC_0521	5	NFX1	ENSG00000086102	H12CORE	0	available	0	0	empty
+reference	THC_0522	5	SOX15	ENSG00000129194	JASPAR2024	1	available	29733	1000	scan
+reference	THC_0522	5	SOX15	ENSG00000129194	H12CORE	1	available	29733	1000	scan
+reference	THC_0523	5	FOSL2	ENSG00000075426	JASPAR2024	1	available	74328	1000	scan
+reference	THC_0523	5	FOSL2	ENSG00000075426	H12CORE	1	available	74328	1000	scan
+reference	THC_0524	5	LHX6	ENSG00000106852	JASPAR2024	1	available	46569	1000	scan
+reference	THC_0524	5	LHX6	ENSG00000106852	H12CORE	1	available	46569	1000	scan
+reference	THC_0525	5	GCM1	ENSG00000137270	JASPAR2024	1	available	64650	1000	scan
+reference	THC_0525	5	GCM1	ENSG00000137270	H12CORE	1	available	64650	1000	scan
+reference	THC_0526	5	RXRA	ENSG00000186350	JASPAR2024	1	available	3624	1000	scan
+reference	THC_0526	5	RXRA	ENSG00000186350	H12CORE	1	available	3624	1000	scan
+reference	THC_0527	5	NR1H4	ENSG00000012504	JASPAR2024	1	available	138	138	scan
+reference	THC_0527	5	NR1H4	ENSG00000012504	H12CORE	1	available	138	138	scan
+reference	THC_0528	5	NFKB1	ENSG00000109320	JASPAR2024	1	available	592	592	scan
+reference	THC_0528	5	NFKB1	ENSG00000109320	H12CORE	1	available	592	592	scan
+reference	THC_0529	5	SRY	ENSG00000184895	JASPAR2024	1	available	17109	1000	scan
+reference	THC_0529	5	SRY	ENSG00000184895	H12CORE	1	available	17109	1000	scan
+reference	THC_0530	5	POU5F1	ENSG00000204531	JASPAR2024	1	available	28097	1000	scan
+reference	THC_0530	5	POU5F1	ENSG00000204531	H12CORE	1	available	28097	1000	scan
+reference	THC_0531	5	YY1	ENSG00000100811	JASPAR2024	1	available	29107	1000	scan
+reference	THC_0531	5	YY1	ENSG00000100811	H12CORE	1	available	29107	1000	scan
+primary	THC_0532	5	THAP10	ENSG00000129028	JASPAR2024	0	available	1	0	no_reference_profile
+primary	THC_0532	5	THAP10	ENSG00000129028	H12CORE	0	available	1	0	no_reference_profile
+primary	THC_0533	5	THAP5	ENSG00000177683	JASPAR2024	0	available	7949	0	no_reference_profile
+primary	THC_0533	5	THAP5	ENSG00000177683	H12CORE	0	available	7949	0	no_reference_profile
+primary	THC_0534	5	THAP7	ENSG00000184436	JASPAR2024	0	available	690	0	no_reference_profile
+primary	THC_0534	5	THAP7	ENSG00000184436	H12CORE	0	available	690	0	no_reference_profile
+primary	THC_0535	5	THAP9	ENSG00000168152	JASPAR2024	0	available	380	0	no_reference_profile
+primary	THC_0535	5	THAP9	ENSG00000168152	H12CORE	0	available	380	0	no_reference_profile
+primary	THC_0536	5	AEBP1	ENSG00000106624	JASPAR2024	0	available	2	0	no_reference_profile
+primary	THC_0536	5	AEBP1	ENSG00000106624	H12CORE	0	available	2	0	no_reference_profile
+primary	THC_0537	5	CC2D1A	ENSG00000132024	JASPAR2024	0	available	1	0	no_reference_profile
+primary	THC_0537	5	CC2D1A	ENSG00000132024	H12CORE	0	available	1	0	no_reference_profile
+primary	THC_0538	5	CENPS	ENSG00000175279	JASPAR2024	0	available	13	0	no_reference_profile
+primary	THC_0538	5	CENPS	ENSG00000175279	H12CORE	0	available	13	0	no_reference_profile
+primary	THC_0539	5	CGGBP1	ENSG00000163320	JASPAR2024	0	available	16565	0	no_reference_profile
+primary	THC_0539	5	CGGBP1	ENSG00000163320	H12CORE	0	available	16565	0	no_reference_profile
+primary	THC_0540	5	CSRNP1	ENSG00000144655	JASPAR2024	0	available	21	0	no_reference_profile
+primary	THC_0540	5	CSRNP1	ENSG00000144655	H12CORE	0	available	21	0	no_reference_profile
+primary	THC_0541	5	CSRNP3	ENSG00000178662	JASPAR2024	0	available	10368	0	no_reference_profile
+primary	THC_0541	5	CSRNP3	ENSG00000178662	H12CORE	0	available	10368	0	no_reference_profile
+primary	THC_0542	5	DACH2	ENSG00000126733	JASPAR2024	0	available	17055	0	no_reference_profile
+primary	THC_0542	5	DACH2	ENSG00000126733	H12CORE	0	available	17055	0	no_reference_profile
+primary	THC_0543	5	DRAP1	ENSG00000175550	JASPAR2024	0	available	28013	0	no_reference_profile
+primary	THC_0543	5	DRAP1	ENSG00000175550	H12CORE	0	available	28013	0	no_reference_profile
+reference	THC_0544	5	YY1	ENSG00000100811	JASPAR2024	1	repeated_sample		0	repeated_sample
+reference	THC_0544	5	YY1	ENSG00000100811	H12CORE	1	repeated_sample		0	repeated_sample
+primary	THC_0545	5	KCNIP3	ENSG00000115041	JASPAR2024	0	available	0	0	empty
+primary	THC_0545	5	KCNIP3	ENSG00000115041	H12CORE	0	available	0	0	empty
+primary	THC_0546	5	PA2G4	ENSG00000170515	JASPAR2024	0	available	1	0	no_reference_profile
+primary	THC_0546	5	PA2G4	ENSG00000170515	H12CORE	0	available	1	0	no_reference_profile
+primary	THC_0547	5	PCGF6	ENSG00000156374	JASPAR2024	0	available	8579	0	no_reference_profile
+primary	THC_0547	5	PCGF6	ENSG00000156374	H12CORE	0	available	8579	0	no_reference_profile
+primary	THC_0548	5	PLSCR1	ENSG00000188313	JASPAR2024	0	available	10	0	no_reference_profile
+primary	THC_0548	5	PLSCR1	ENSG00000188313	H12CORE	0	available	10	0	no_reference_profile
+primary	THC_0549	5	PURB	ENSG00000146676	JASPAR2024	0	available	2	0	no_reference_profile
+primary	THC_0549	5	PURB	ENSG00000146676	H12CORE	0	available	2	0	no_reference_profile
+primary	THC_0550	5	RBCK1	ENSG00000125826	JASPAR2024	0	available	6	0	no_reference_profile
+primary	THC_0550	5	RBCK1	ENSG00000125826	H12CORE	0	available	6	0	no_reference_profile
+primary	THC_0551	5	SKIL	ENSG00000136603	JASPAR2024	0	available	16	0	no_reference_profile
+primary	THC_0551	5	SKIL	ENSG00000136603	H12CORE	0	available	16	0	no_reference_profile
+primary	THC_0552	5	SKI	ENSG00000157933	JASPAR2024	0	available	4	0	no_reference_profile
+primary	THC_0552	5	SKI	ENSG00000157933	H12CORE	0	available	4	0	no_reference_profile
+primary	THC_0562	5	CHCHD3	ENSG00000106554	JASPAR2024	0	available	4	0	no_reference_profile
+primary	THC_0562	5	CHCHD3	ENSG00000106554	H12CORE	0	available	4	0	no_reference_profile
+primary	THC_0563	5	PRR12	ENSG00000126464	JASPAR2024	0	available	7429	0	no_reference_profile
+primary	THC_0563	5	PRR12	ENSG00000126464	H12CORE	0	available	7429	0	no_reference_profile
+primary	THC_0564	5	NCOA3	ENSG00000124151	JASPAR2024	0	available	14365	0	no_reference_profile
+primary	THC_0564	5	NCOA3	ENSG00000124151	H12CORE	0	available	14365	0	no_reference_profile
+primary	THC_0565	5	CREB3L3	ENSG00000060566	JASPAR2024	0	available	1718	0	no_reference_profile
+primary	THC_0565	5	CREB3L3	ENSG00000060566	H12CORE	0	available	1718	0	no_reference_profile
+primary	THC_0566	5	FAM170A	ENSG00000164334	JASPAR2024	0	available	2	0	no_reference_profile
+primary	THC_0566	5	FAM170A	ENSG00000164334	H12CORE	0	available	2	0	no_reference_profile
+primary	THC_0567	5	JAZF1	ENSG00000153814	JASPAR2024	0	available	194	0	no_reference_profile
+primary	THC_0567	5	JAZF1	ENSG00000153814	H12CORE	0	available	194	0	no_reference_profile
+primary	THC_0568	5	L3MBTL4	ENSG00000154655	JASPAR2024	0	available	26403	0	no_reference_profile
+primary	THC_0568	5	L3MBTL4	ENSG00000154655	H12CORE	0	available	26403	0	no_reference_profile
+primary	THC_0569	5	PRDM2	ENSG00000116731	JASPAR2024	0	no_file		0	no_file
+primary	THC_0569	5	PRDM2	ENSG00000116731	H12CORE	0	no_file		0	no_file
+primary	THC_0570	5	ZFP91	ENSG00000186660	JASPAR2024	0	available	0	0	empty
+primary	THC_0570	5	ZFP91	ENSG00000186660	H12CORE	1	available	0	0	empty
+primary	THC_0571	5	ZNF131	ENSG00000172262	JASPAR2024	0	available	18389	0	no_reference_profile
+primary	THC_0571	5	ZNF131	ENSG00000172262	H12CORE	0	available	18389	0	no_reference_profile
+primary	THC_0572	5	ZNF335	ENSG00000198026	JASPAR2024	0	available	47487	0	no_reference_profile
+primary	THC_0572	5	ZNF335	ENSG00000198026	H12CORE	1	available	47487	47487	scan
+primary	THC_0573	5	ZNF43	ENSG00000198521	JASPAR2024	0	available	27378	0	no_reference_profile
+primary	THC_0573	5	ZNF43	ENSG00000198521	H12CORE	0	available	27378	0	no_reference_profile
+primary	THC_0574	5	ZNF526	ENSG00000167625	JASPAR2024	0	available	27128	0	no_reference_profile
+primary	THC_0574	5	ZNF526	ENSG00000167625	H12CORE	0	available	27128	0	no_reference_profile
+reference	THC_0575	5	CTCF	ENSG00000102974	JASPAR2024	1	repeated_sample		0	repeated_sample
+reference	THC_0575	5	CTCF	ENSG00000102974	H12CORE	1	repeated_sample		0	repeated_sample
+primary	THC_0576	5	ZNF568	ENSG00000198453	JASPAR2024	0	available	9	0	no_reference_profile
+primary	THC_0576	5	ZNF568	ENSG00000198453	H12CORE	0	available	9	0	no_reference_profile
+primary	THC_0577	5	ZNF57	ENSG00000171970	JASPAR2024	0	available	7327	0	no_reference_profile
+primary	THC_0577	5	ZNF57	ENSG00000171970	H12CORE	0	available	7327	0	no_reference_profile
+primary	THC_0579	5	ZNF587B	ENSG00000269343	JASPAR2024	0	available	48	0	no_reference_profile
+primary	THC_0579	5	ZNF587B	ENSG00000269343	H12CORE	0	available	48	0	no_reference_profile
+primary	THC_0580	5	ZNF598	ENSG00000167962	JASPAR2024	0	available	0	0	empty
+primary	THC_0580	5	ZNF598	ENSG00000167962	H12CORE	0	available	0	0	empty
+primary	THC_0581	5	ZNF618	ENSG00000157657	JASPAR2024	0	available	1609	0	no_reference_profile
+primary	THC_0581	5	ZNF618	ENSG00000157657	H12CORE	0	available	1609	0	no_reference_profile
+primary	THC_0582	5	ZNF630	ENSG00000221994	JASPAR2024	0	available	9	0	no_reference_profile
+primary	THC_0582	5	ZNF630	ENSG00000221994	H12CORE	0	available	9	0	no_reference_profile
+primary	THC_0583	5	ZNF644	ENSG00000122482	JASPAR2024	0	available	107097	0	no_reference_profile
+primary	THC_0583	5	ZNF644	ENSG00000122482	H12CORE	0	available	107097	0	no_reference_profile
+primary	THC_0584	5	ZNF654	ENSG00000175105	JASPAR2024	0	available	0	0	empty
+primary	THC_0584	5	ZNF654	ENSG00000175105	H12CORE	0	available	0	0	empty
+primary	THC_0585	5	ZNF665	ENSG00000197497	JASPAR2024	0	available	6136	0	no_reference_profile
+primary	THC_0585	5	ZNF665	ENSG00000197497	H12CORE	0	available	6136	0	no_reference_profile
+primary	THC_0586	5	ZNF672	ENSG00000171161	JASPAR2024	0	available	1803	0	no_reference_profile
+primary	THC_0586	5	ZNF672	ENSG00000171161	H12CORE	0	available	1803	0	no_reference_profile
+primary	THC_0587	5	ZNF678	ENSG00000181450	JASPAR2024	0	available	3	0	no_reference_profile
+primary	THC_0587	5	ZNF678	ENSG00000181450	H12CORE	0	available	3	0	no_reference_profile
+primary	THC_0588	5	ZNF687	ENSG00000143373	JASPAR2024	0	available	2	0	no_reference_profile
+primary	THC_0588	5	ZNF687	ENSG00000143373	H12CORE	0	available	2	0	no_reference_profile
+primary	THC_0589	5	ZNF689	ENSG00000156853	JASPAR2024	0	available	5007	0	no_reference_profile
+primary	THC_0589	5	ZNF689	ENSG00000156853	H12CORE	0	available	5007	0	no_reference_profile
+primary	THC_0590	5	ZNF699	ENSG00000196110	JASPAR2024	0	available	142	0	no_reference_profile
+primary	THC_0590	5	ZNF699	ENSG00000196110	H12CORE	0	available	142	0	no_reference_profile
+primary	THC_0591	5	ZNF703	ENSG00000183779	JASPAR2024	0	available	12	0	no_reference_profile
+primary	THC_0591	5	ZNF703	ENSG00000183779	H12CORE	0	available	12	0	no_reference_profile
+primary	THC_0592	5	ZNF709	ENSG00000242852	JASPAR2024	0	available	188	0	no_reference_profile
+primary	THC_0592	5	ZNF709	ENSG00000242852	H12CORE	0	available	188	0	no_reference_profile
+primary	THC_0593	5	ZNF721	ENSG00000182903	JASPAR2024	0	available	5367	0	no_reference_profile
+primary	THC_0593	5	ZNF721	ENSG00000182903	H12CORE	0	available	5367	0	no_reference_profile
+primary	THC_0594	5	ZNF726	ENSG00000213967	JASPAR2024	0	available	119	0	no_reference_profile
+primary	THC_0594	5	ZNF726	ENSG00000213967	H12CORE	0	available	119	0	no_reference_profile
+primary	THC_0595	5	ZNF732	ENSG00000186777	JASPAR2024	0	available	6839	0	no_reference_profile
+primary	THC_0595	5	ZNF732	ENSG00000186777	H12CORE	0	available	6839	0	no_reference_profile
+primary	THC_0596	5	ZNF763	ENSG00000197054	JASPAR2024	0	available	113	0	no_reference_profile
+primary	THC_0596	5	ZNF763	ENSG00000197054	H12CORE	0	available	113	0	no_reference_profile
+primary	THC_0597	5	ZNF773	ENSG00000152439	JASPAR2024	0	available	305	0	no_reference_profile
+primary	THC_0597	5	ZNF773	ENSG00000152439	H12CORE	0	available	305	0	no_reference_profile
+primary	THC_0598	5	ZNF780B	ENSG00000128000	JASPAR2024	0	available	965	0	no_reference_profile
+primary	THC_0598	5	ZNF780B	ENSG00000128000	H12CORE	0	available	965	0	no_reference_profile
+primary	THC_0599	5	ZNF700	ENSG00000196757	JASPAR2024	0	available	20	0	no_reference_profile
+primary	THC_0599	5	ZNF700	ENSG00000196757	H12CORE	0	available	20	0	no_reference_profile
+primary	THC_0600	5	ZNF646	ENSG00000167395	JASPAR2024	0	available	33584	0	no_reference_profile
+primary	THC_0600	5	ZNF646	ENSG00000167395	H12CORE	0	available	33584	0	no_reference_profile
+primary	THC_0601	5	ZNF800	ENSG00000048405	JASPAR2024	0	available	40152	0	no_reference_profile
+primary	THC_0601	5	ZNF800	ENSG00000048405	H12CORE	0	available	40152	0	no_reference_profile
+primary	THC_0602	5	ZNF814	ENSG00000204514	JASPAR2024	0	available	118	0	no_reference_profile
+primary	THC_0602	5	ZNF814	ENSG00000204514	H12CORE	0	available	118	0	no_reference_profile
+primary	THC_0603	5	ZNF831	ENSG00000124203	JASPAR2024	0	available	263	0	no_reference_profile
+primary	THC_0603	5	ZNF831	ENSG00000124203	H12CORE	0	available	263	0	no_reference_profile
+primary	THC_0604	5	ZNF841	ENSG00000197608	JASPAR2024	0	available	30361	0	no_reference_profile
+primary	THC_0604	5	ZNF841	ENSG00000197608	H12CORE	0	available	30361	0	no_reference_profile
+primary	THC_0605	5	ZNF845	ENSG00000213799	JASPAR2024	0	available	2283	0	no_reference_profile
+primary	THC_0605	5	ZNF845	ENSG00000213799	H12CORE	0	available	2283	0	no_reference_profile
+primary	THC_0606	5	ZNF865	ENSG00000261221	JASPAR2024	0	available	85334	0	no_reference_profile
+primary	THC_0606	5	ZNF865	ENSG00000261221	H12CORE	0	available	85334	0	no_reference_profile
+primary	THC_0607	5	ZGPAT	ENSG00000197114	JASPAR2024	0	available	31	0	no_reference_profile
+primary	THC_0607	5	ZGPAT	ENSG00000197114	H12CORE	0	available	31	0	no_reference_profile
+primary	THC_0608	5	GATAD2A	ENSG00000167491	JASPAR2024	0	available	28545	0	no_reference_profile
+primary	THC_0608	5	GATAD2A	ENSG00000167491	H12CORE	0	available	28545	0	no_reference_profile
+primary	THC_0609	5	HSFX1	ENSG00000171116	JASPAR2024	0	available	4	0	no_reference_profile
+primary	THC_0609	5	HSFX1	ENSG00000171116	H12CORE	0	available	4	0	no_reference_profile
+primary	THC_0610	5	MSANTD1	ENSG00000188981	JASPAR2024	0	available	114642	0	no_reference_profile
+primary	THC_0610	5	MSANTD1	ENSG00000188981	H12CORE	0	available	114642	0	no_reference_profile
+primary	THC_0611	5	MBD4	ENSG00000129071	JASPAR2024	0	available	28371	0	no_reference_profile
+primary	THC_0611	5	MBD4	ENSG00000129071	H12CORE	0	available	28371	0	no_reference_profile
+primary	THC_0612	5	PIN1	ENSG00000127445	JASPAR2024	0	available	18561	0	no_reference_profile
+primary	THC_0612	5	PIN1	ENSG00000127445	H12CORE	0	available	18561	0	no_reference_profile
+primary	THC_0613	5	BAZ2B	ENSG00000123636	JASPAR2024	0	available	10355	0	no_reference_profile
+primary	THC_0613	5	BAZ2B	ENSG00000123636	H12CORE	0	available	10355	0	no_reference_profile
+primary	THC_0614	5	MSANTD4	ENSG00000170903	JASPAR2024	0	available	30624	0	no_reference_profile
+primary	THC_0614	5	MSANTD4	ENSG00000170903	H12CORE	0	available	30624	0	no_reference_profile
+primary	THC_0615	5	MYSM1	ENSG00000162601	JASPAR2024	0	available	129	0	no_reference_profile
+primary	THC_0615	5	MYSM1	ENSG00000162601	H12CORE	0	available	129	0	no_reference_profile
+primary	THC_0616	5	MYRFL	ENSG00000166268	JASPAR2024	0	available	45837	0	no_reference_profile
+primary	THC_0616	5	MYRFL	ENSG00000166268	H12CORE	0	available	45837	0	no_reference_profile
+primary	THC_0617	5	NFX1	ENSG00000086102	JASPAR2024	0	available	2	0	no_reference_profile
+primary	THC_0617	5	NFX1	ENSG00000086102	H12CORE	0	available	2	0	no_reference_profile
+reference	THC_0618	5	SOX15	ENSG00000129194	JASPAR2024	1	available	35252	1000	scan
+reference	THC_0618	5	SOX15	ENSG00000129194	H12CORE	1	available	35252	1000	scan
+reference	THC_0619	5	FOSL2	ENSG00000075426	JASPAR2024	1	available	72656	1000	scan
+reference	THC_0619	5	FOSL2	ENSG00000075426	H12CORE	1	available	72656	1000	scan
+reference	THC_0620	5	LHX6	ENSG00000106852	JASPAR2024	1	available	16076	1000	scan
+reference	THC_0620	5	LHX6	ENSG00000106852	H12CORE	1	available	16076	1000	scan
+reference	THC_0621	5	GCM1	ENSG00000137270	JASPAR2024	1	available	75930	1000	scan
+reference	THC_0621	5	GCM1	ENSG00000137270	H12CORE	1	available	75930	1000	scan
+reference	THC_0622	5	RXRA	ENSG00000186350	JASPAR2024	1	available	307	307	scan
+reference	THC_0622	5	RXRA	ENSG00000186350	H12CORE	1	available	307	307	scan
+reference	THC_0623	5	NR1H4	ENSG00000012504	JASPAR2024	1	available	9446	1000	scan
+reference	THC_0623	5	NR1H4	ENSG00000012504	H12CORE	1	available	9446	1000	scan
+reference	THC_0624	5	NFKB1	ENSG00000109320	JASPAR2024	1	available	41235	1000	scan
+reference	THC_0624	5	NFKB1	ENSG00000109320	H12CORE	1	available	41235	1000	scan
+reference	THC_0625	5	SRY	ENSG00000184895	JASPAR2024	1	available	17181	1000	scan
+reference	THC_0625	5	SRY	ENSG00000184895	H12CORE	1	available	17181	1000	scan
+reference	THC_0626	5	POU5F1	ENSG00000204531	JASPAR2024	1	available	779	779	scan
+reference	THC_0626	5	POU5F1	ENSG00000204531	H12CORE	1	available	779	779	scan
+reference	THC_0627	5	YY1	ENSG00000100811	JASPAR2024	1	available	30437	1000	scan
+reference	THC_0627	5	YY1	ENSG00000100811	H12CORE	1	available	30437	1000	scan
+primary	THC_0628	5	THAP10	ENSG00000129028	JASPAR2024	0	available	12910	0	no_reference_profile
+primary	THC_0628	5	THAP10	ENSG00000129028	H12CORE	0	available	12910	0	no_reference_profile
+primary	THC_0629	5	THAP5	ENSG00000177683	JASPAR2024	0	available	36	0	no_reference_profile
+primary	THC_0629	5	THAP5	ENSG00000177683	H12CORE	0	available	36	0	no_reference_profile
+primary	THC_0630	5	THAP7	ENSG00000184436	JASPAR2024	0	no_file		0	no_file
+primary	THC_0630	5	THAP7	ENSG00000184436	H12CORE	0	no_file		0	no_file
+primary	THC_0631	5	THAP9	ENSG00000168152	JASPAR2024	0	available	175	0	no_reference_profile
+primary	THC_0631	5	THAP9	ENSG00000168152	H12CORE	0	available	175	0	no_reference_profile
+primary	THC_0632	5	BRF2	ENSG00000104221	JASPAR2024	0	available	28	0	no_reference_profile
+primary	THC_0632	5	BRF2	ENSG00000104221	H12CORE	0	available	28	0	no_reference_profile
+primary	THC_0633	5	CENPA	ENSG00000115163	JASPAR2024	0	available	67175	0	no_reference_profile
+primary	THC_0633	5	CENPA	ENSG00000115163	H12CORE	0	available	67175	0	no_reference_profile
+primary	THC_0634	5	CENPT	ENSG00000102901	JASPAR2024	0	available	0	0	empty
+primary	THC_0634	5	CENPT	ENSG00000102901	H12CORE	0	available	0	0	empty
+primary	THC_0635	5	CGGBP1	ENSG00000163320	JASPAR2024	0	available	14718	0	no_reference_profile
+primary	THC_0635	5	CGGBP1	ENSG00000163320	H12CORE	0	available	14718	0	no_reference_profile
+primary	THC_0636	5	CSRNP2	ENSG00000110925	JASPAR2024	0	available	192	0	no_reference_profile
+primary	THC_0636	5	CSRNP2	ENSG00000110925	H12CORE	0	available	192	0	no_reference_profile
+primary	THC_0637	5	DACH1	ENSG00000276644	JASPAR2024	0	available	10	0	no_reference_profile
+primary	THC_0637	5	DACH1	ENSG00000276644	H12CORE	0	available	10	0	no_reference_profile
+primary	THC_0638	5	DR1	ENSG00000117505	JASPAR2024	0	available	1212	0	no_reference_profile
+primary	THC_0638	5	DR1	ENSG00000117505	H12CORE	0	available	1212	0	no_reference_profile
+primary	THC_0639	5	GLMP	ENSG00000198715	JASPAR2024	0	available	36	0	no_reference_profile
+primary	THC_0639	5	GLMP	ENSG00000198715	H12CORE	0	available	36	0	no_reference_profile
+primary	THC_0640	5	GPBP1L1	ENSG00000159592	JASPAR2024	0	available	3	0	no_reference_profile
+primary	THC_0640	5	GPBP1L1	ENSG00000159592	H12CORE	0	available	3	0	no_reference_profile
+primary	THC_0641	5	NKRF	ENSG00000186416	JASPAR2024	0	available	3	0	no_reference_profile
+primary	THC_0641	5	NKRF	ENSG00000186416	H12CORE	0	available	3	0	no_reference_profile
+primary	THC_0642	5	PCGF2	ENSG00000277258	JASPAR2024	0	available	567	0	no_reference_profile
+primary	THC_0642	5	PCGF2	ENSG00000277258	H12CORE	0	available	567	0	no_reference_profile
+primary	THC_0643	5	PHF19	ENSG00000119403	JASPAR2024	0	available	1776	0	no_reference_profile
+primary	THC_0643	5	PHF19	ENSG00000119403	H12CORE	0	available	1776	0	no_reference_profile
+primary	THC_0644	5	PREB	ENSG00000138073	JASPAR2024	0	available	10	0	no_reference_profile
+primary	THC_0644	5	PREB	ENSG00000138073	H12CORE	0	available	10	0	no_reference_profile
+primary	THC_0645	5	PURG	ENSG00000172733	JASPAR2024	0	available	22	0	no_reference_profile
+primary	THC_0645	5	PURG	ENSG00000172733	H12CORE	0	available	22	0	no_reference_profile
+primary	THC_0646	5	SCMH1	ENSG00000010803	JASPAR2024	0	available	1	0	no_reference_profile
+primary	THC_0646	5	SCMH1	ENSG00000010803	H12CORE	0	available	1	0	no_reference_profile
+primary	THC_0647	5	RAG1	ENSG00000166349	JASPAR2024	0	available	23261	0	no_reference_profile
+primary	THC_0647	5	RAG1	ENSG00000166349	H12CORE	0	available	23261	0	no_reference_profile
+primary	THC_0658	5	DOT1L	ENSG00000104885	JASPAR2024	0	available	258	0	no_reference_profile
+primary	THC_0658	5	DOT1L	ENSG00000104885	H12CORE	0	available	258	0	no_reference_profile
+primary	THC_0659	5	CBX2	ENSG00000173894	JASPAR2024	0	available	2243	0	no_reference_profile
+primary	THC_0659	5	CBX2	ENSG00000173894	H12CORE	0	available	2243	0	no_reference_profile
+primary	THC_0660	5	AHDC1	ENSG00000126705	JASPAR2024	0	available	131	0	no_reference_profile
+primary	THC_0660	5	AHDC1	ENSG00000126705	H12CORE	0	available	131	0	no_reference_profile
+primary	THC_0661	5	USF3	ENSG00000176542	JASPAR2024	0	available	18164	0	no_reference_profile
+primary	THC_0661	5	USF3	ENSG00000176542	H12CORE	0	available	18164	0	no_reference_profile
+primary	THC_0662	5	FIZ1	ENSG00000179943	JASPAR2024	0	available	21534	0	no_reference_profile
+primary	THC_0662	5	FIZ1	ENSG00000179943	H12CORE	0	available	21534	0	no_reference_profile
+primary	THC_0663	5	KAT7	ENSG00000136504	JASPAR2024	0	available	17061	0	no_reference_profile
+primary	THC_0663	5	KAT7	ENSG00000136504	H12CORE	0	available	17061	0	no_reference_profile
+primary	THC_0664	5	MYT1	ENSG00000196132	JASPAR2024	0	available	804	0	no_reference_profile
+primary	THC_0664	5	MYT1	ENSG00000196132	H12CORE	0	available	804	0	no_reference_profile
+primary	THC_0665	5	TSHZ2	ENSG00000182463	JASPAR2024	0	available	132	0	no_reference_profile
+primary	THC_0665	5	TSHZ2	ENSG00000182463	H12CORE	0	available	132	0	no_reference_profile
+primary	THC_0666	5	ZKSCAN4	ENSG00000187626	JASPAR2024	0	no_file		0	no_file
+primary	THC_0666	5	ZKSCAN4	ENSG00000187626	H12CORE	0	no_file		0	no_file
+primary	THC_0667	5	ZNF292	ENSG00000188994	JASPAR2024	0	no_file		0	no_file
+primary	THC_0667	5	ZNF292	ENSG00000188994	H12CORE	0	no_file		0	no_file
+primary	THC_0668	5	ZNF407	ENSG00000215421	JASPAR2024	0	available	2208	0	no_reference_profile
+primary	THC_0668	5	ZNF407	ENSG00000215421	H12CORE	1	available	2208	2208	scan
+primary	THC_0669	5	ZNF518B	ENSG00000178163	JASPAR2024	0	repeated_sample		0	repeated_sample
+primary	THC_0669	5	ZNF518B	ENSG00000178163	H12CORE	0	repeated_sample		0	repeated_sample
+primary	THC_0670	5	ZNF532	ENSG00000074657	JASPAR2024	0	available	27122	0	no_reference_profile
+primary	THC_0670	5	ZNF532	ENSG00000074657	H12CORE	0	available	27122	0	no_reference_profile
+primary	THC_0671	5	ZNF551	ENSG00000204519	JASPAR2024	0	available	2654	0	no_reference_profile
+primary	THC_0671	5	ZNF551	ENSG00000204519	H12CORE	0	available	2654	0	no_reference_profile
+primary	THC_0672	5	ZNF569	ENSG00000196437	JASPAR2024	0	available	0	0	empty
+primary	THC_0672	5	ZNF569	ENSG00000196437	H12CORE	0	available	0	0	empty
+primary	THC_0673	5	ZNF575	ENSG00000176472	JASPAR2024	0	available	2571	0	no_reference_profile
+primary	THC_0673	5	ZNF575	ENSG00000176472	H12CORE	0	available	2571	0	no_reference_profile
+primary	THC_0674	5	ZNF579	ENSG00000218891	JASPAR2024	0	available	536	0	no_reference_profile
+primary	THC_0674	5	ZNF579	ENSG00000218891	H12CORE	0	available	536	0	no_reference_profile
+primary	THC_0675	5	ZNF592	ENSG00000166716	JASPAR2024	0	available	16029	0	no_reference_profile
+primary	THC_0675	5	ZNF592	ENSG00000166716	H12CORE	0	available	16029	0	no_reference_profile
+primary	THC_0676	5	ZNF608	ENSG00000168916	JASPAR2024	0	available	1573	0	no_reference_profile
+primary	THC_0676	5	ZNF608	ENSG00000168916	H12CORE	0	available	1573	0	no_reference_profile
+primary	THC_0677	5	ZNF623	ENSG00000183309	JASPAR2024	0	available	5036	0	no_reference_profile
+primary	THC_0677	5	ZNF623	ENSG00000183309	H12CORE	1	available	5036	5036	scan
+primary	THC_0678	5	ZNF639	ENSG00000121864	JASPAR2024	0	available	20433	0	no_reference_profile
+primary	THC_0678	5	ZNF639	ENSG00000121864	H12CORE	0	available	20433	0	no_reference_profile
+primary	THC_0679	5	ZNF648	ENSG00000179930	JASPAR2024	0	available	46676	0	no_reference_profile
+primary	THC_0679	5	ZNF648	ENSG00000179930	H12CORE	0	available	46676	0	no_reference_profile
+primary	THC_0680	5	ZNF66	ENSG00000160229	JASPAR2024	0	available	17702	0	no_reference_profile
+primary	THC_0680	5	ZNF66	ENSG00000160229	H12CORE	0	available	17702	0	no_reference_profile
+primary	THC_0681	5	ZNF668	ENSG00000167394	JASPAR2024	0	available	0	0	empty
+primary	THC_0681	5	ZNF668	ENSG00000167394	H12CORE	0	available	0	0	empty
+primary	THC_0682	5	ZNF676	ENSG00000196109	JASPAR2024	0	available	8	0	no_reference_profile
+primary	THC_0682	5	ZNF676	ENSG00000196109	H12CORE	0	available	8	0	no_reference_profile
+primary	THC_0683	5	ZNF683	ENSG00000176083	JASPAR2024	0	available	124	0	no_reference_profile
+primary	THC_0683	5	ZNF683	ENSG00000176083	H12CORE	0	available	124	0	no_reference_profile
+primary	THC_0684	5	ZNF688	ENSG00000229809	JASPAR2024	0	available	639	0	no_reference_profile
+primary	THC_0684	5	ZNF688	ENSG00000229809	H12CORE	0	available	639	0	no_reference_profile
+primary	THC_0685	5	ZNF696	ENSG00000185730	JASPAR2024	0	available	353	0	no_reference_profile
+primary	THC_0685	5	ZNF696	ENSG00000185730	H12CORE	0	available	353	0	no_reference_profile
+primary	THC_0686	5	ZNF70	ENSG00000187792	JASPAR2024	0	available	24066	0	no_reference_profile
+primary	THC_0686	5	ZNF70	ENSG00000187792	H12CORE	0	available	24066	0	no_reference_profile
+primary	THC_0687	5	ZNF705E	ENSG00000214534	JASPAR2024	0	available	3421	0	no_reference_profile
+primary	THC_0687	5	ZNF705E	ENSG00000214534	H12CORE	0	available	3421	0	no_reference_profile
+primary	THC_0688	5	ZNF721	ENSG00000182903	JASPAR2024	0	available	27013	0	no_reference_profile
+primary	THC_0688	5	ZNF721	ENSG00000182903	H12CORE	0	available	27013	0	no_reference_profile
+primary	THC_0689	5	ZNF724	ENSG00000196081	JASPAR2024	0	available	706	0	no_reference_profile
+primary	THC_0689	5	ZNF724	ENSG00000196081	H12CORE	0	available	706	0	no_reference_profile
+primary	THC_0690	5	ZNF728	ENSG00000269067	JASPAR2024	0	available	11610	0	no_reference_profile
+primary	THC_0690	5	ZNF728	ENSG00000269067	H12CORE	0	available	11610	0	no_reference_profile
+primary	THC_0691	5	ZNF746	ENSG00000181220	JASPAR2024	0	available	19761	0	no_reference_profile
+primary	THC_0691	5	ZNF746	ENSG00000181220	H12CORE	0	available	19761	0	no_reference_profile
+primary	THC_0692	5	ZNF772	ENSG00000197128	JASPAR2024	0	available	152	0	no_reference_profile
+primary	THC_0692	5	ZNF772	ENSG00000197128	H12CORE	0	available	152	0	no_reference_profile
+primary	THC_0693	5	ZNF775	ENSG00000196456	JASPAR2024	0	available	42883	0	no_reference_profile
+primary	THC_0693	5	ZNF775	ENSG00000196456	H12CORE	0	available	42883	0	no_reference_profile
+primary	THC_0694	5	ZNF781	ENSG00000196381	JASPAR2024	0	available	21	0	no_reference_profile
+primary	THC_0694	5	ZNF781	ENSG00000196381	H12CORE	0	available	21	0	no_reference_profile
+primary	THC_0695	5	ZNF717	ENSG00000227124	JASPAR2024	0	available	2778	0	no_reference_profile
+primary	THC_0695	5	ZNF717	ENSG00000227124	H12CORE	0	available	2778	0	no_reference_profile
+primary	THC_0696	5	ZNF788P	ENSG00000214189	JASPAR2024	0	available	20	0	no_reference_profile
+primary	THC_0696	5	ZNF788P	ENSG00000214189	H12CORE	0	available	20	0	no_reference_profile
+primary	THC_0697	5	ZNF804A	ENSG00000170396	JASPAR2024	0	available	1	0	no_reference_profile
+primary	THC_0697	5	ZNF804A	ENSG00000170396	H12CORE	0	available	1	0	no_reference_profile
+primary	THC_0698	5	ZNF83	ENSG00000167766	JASPAR2024	0	available	149	0	no_reference_profile
+primary	THC_0698	5	ZNF83	ENSG00000167766	H12CORE	0	available	149	0	no_reference_profile
+primary	THC_0699	5	ZNF836	ENSG00000196267	JASPAR2024	0	available	5221	0	no_reference_profile
+primary	THC_0699	5	ZNF836	ENSG00000196267	H12CORE	0	available	5221	0	no_reference_profile
+primary	THC_0700	5	ZNF844	ENSG00000223547	JASPAR2024	0	available	2	0	no_reference_profile
+primary	THC_0700	5	ZNF844	ENSG00000223547	H12CORE	0	available	2	0	no_reference_profile
+primary	THC_0701	5	ZNF850	ENSG00000267041	JASPAR2024	0	available	23632	0	no_reference_profile
+primary	THC_0701	5	ZNF850	ENSG00000267041	H12CORE	0	available	23632	0	no_reference_profile
+primary	THC_0702	5	ZNF878	ENSG00000257446	JASPAR2024	0	available	1831	0	no_reference_profile
+primary	THC_0702	5	ZNF878	ENSG00000257446	H12CORE	0	available	1831	0	no_reference_profile
+primary	THC_0703	5	TET3	ENSG00000187605	JASPAR2024	0	available	27129	0	no_reference_profile
+primary	THC_0703	5	TET3	ENSG00000187605	H12CORE	0	available	27129	0	no_reference_profile
+primary	THC_0704	5	POU5F2	ENSG00000248483	JASPAR2024	0	available	3851	0	no_reference_profile
+primary	THC_0704	5	POU5F2	ENSG00000248483	H12CORE	0	available	3851	0	no_reference_profile
+primary	THC_0705	5	HSFX2	ENSG00000268738	JASPAR2024	0	available	12273	0	no_reference_profile
+primary	THC_0705	5	HSFX2	ENSG00000268738	H12CORE	0	available	12273	0	no_reference_profile
+primary	THC_0706	5	MBD3	ENSG00000071655	JASPAR2024	0	available	40170	0	no_reference_profile
+primary	THC_0706	5	MBD3	ENSG00000071655	H12CORE	0	available	40170	0	no_reference_profile
+primary	THC_0707	5	MBD6	ENSG00000166987	JASPAR2024	0	available	14215	0	no_reference_profile
+primary	THC_0707	5	MBD6	ENSG00000166987	H12CORE	0	available	14215	0	no_reference_profile
+primary	THC_0708	5	SETDB2	ENSG00000136169	JASPAR2024	0	available	11	0	no_reference_profile
+primary	THC_0708	5	SETDB2	ENSG00000136169	H12CORE	0	available	11	0	no_reference_profile
+primary	THC_0709	5	DMTF1	ENSG00000135164	JASPAR2024	0	available	37141	0	no_reference_profile
+primary	THC_0709	5	DMTF1	ENSG00000135164	H12CORE	0	available	37141	0	no_reference_profile
+primary	THC_0710	5	MYPOP	ENSG00000176182	JASPAR2024	0	available	32456	0	no_reference_profile
+primary	THC_0710	5	MYPOP	ENSG00000176182	H12CORE	0	available	32456	0	no_reference_profile
+primary	THC_0711	5	TERF1	ENSG00000147601	JASPAR2024	0	available	3071	0	no_reference_profile
+primary	THC_0711	5	TERF1	ENSG00000147601	H12CORE	0	available	3071	0	no_reference_profile
+primary	THC_0713	5	SP100	ENSG00000067066	JASPAR2024	0	available	19822	0	no_reference_profile
+primary	THC_0713	5	SP100	ENSG00000067066	H12CORE	0	available	19822	0	no_reference_profile
+reference	THC_0714	5	SOX2	ENSG00000181449	JASPAR2024	1	available	72911	1000	scan
+reference	THC_0714	5	SOX2	ENSG00000181449	H12CORE	1	available	72911	1000	scan
+reference	THC_0715	5	JUNB	ENSG00000171223	JASPAR2024	1	available	354	354	scan
+reference	THC_0715	5	JUNB	ENSG00000171223	H12CORE	1	available	354	354	scan
+reference	THC_0716	5	VDR	ENSG00000111424	JASPAR2024	1	available	22099	1000	scan
+reference	THC_0716	5	VDR	ENSG00000111424	H12CORE	1	available	22099	1000	scan
+reference	THC_0717	5	RORB	ENSG00000198963	JASPAR2024	1	available	64	64	scan
+reference	THC_0717	5	RORB	ENSG00000198963	H12CORE	1	available	64	64	scan
+reference	THC_0718	5	RARA	ENSG00000131759	JASPAR2024	1	available	2865	1000	scan
+reference	THC_0718	5	RARA	ENSG00000131759	H12CORE	1	available	2865	1000	scan
+reference	THC_0719	5	PAX7	ENSG00000009709	JASPAR2024	1	available	88478	1000	scan
+reference	THC_0719	5	PAX7	ENSG00000009709	H12CORE	1	available	88478	1000	scan
+reference	THC_0720	5	MAX	ENSG00000125952	JASPAR2024	1	available	35261	1000	scan
+reference	THC_0720	5	MAX	ENSG00000125952	H12CORE	1	available	35261	1000	scan
+reference	THC_0721	5	MYF6	ENSG00000111046	JASPAR2024	1	available	87925	1000	scan
+reference	THC_0721	5	MYF6	ENSG00000111046	H12CORE	1	available	87925	1000	scan
+reference	THC_0722	5	LEF1	ENSG00000138795	JASPAR2024	1	available	79597	1000	scan
+reference	THC_0722	5	LEF1	ENSG00000138795	H12CORE	1	available	79597	1000	scan
+reference	THC_0723	5	MGA	ENSG00000174197	JASPAR2024	1	available	87	87	scan
+reference	THC_0723	5	MGA	ENSG00000174197	H12CORE	1	available	87	87	scan
+primary	THC_0724	5	THAP4	ENSG00000176946	JASPAR2024	0	available	1518	0	no_reference_profile
+primary	THC_0724	5	THAP4	ENSG00000176946	H12CORE	0	available	1518	0	no_reference_profile
+primary	THC_0725	5	THAP6	ENSG00000174796	JASPAR2024	0	available	9243	0	no_reference_profile
+primary	THC_0725	5	THAP6	ENSG00000174796	H12CORE	0	available	9243	0	no_reference_profile
+primary	THC_0726	5	THAP8	ENSG00000161277	JASPAR2024	0	available	4958	0	no_reference_profile
+primary	THC_0726	5	THAP8	ENSG00000161277	H12CORE	0	available	4958	0	no_reference_profile
+primary	THC_0727	5	THAP9	ENSG00000168152	JASPAR2024	0	repeated_sample		0	repeated_sample
+primary	THC_0727	5	THAP9	ENSG00000168152	H12CORE	0	repeated_sample		0	repeated_sample
+primary	THC_0728	5	BRF2	ENSG00000104221	JASPAR2024	0	available	22	0	no_reference_profile
+primary	THC_0728	5	BRF2	ENSG00000104221	H12CORE	0	available	22	0	no_reference_profile
+primary	THC_0729	5	CENPA	ENSG00000115163	JASPAR2024	0	available	17374	0	no_reference_profile
+primary	THC_0729	5	CENPA	ENSG00000115163	H12CORE	0	available	17374	0	no_reference_profile
+primary	THC_0730	5	CENPT	ENSG00000102901	JASPAR2024	0	available	0	0	empty
+primary	THC_0730	5	CENPT	ENSG00000102901	H12CORE	0	available	0	0	empty
+primary	THC_0731	5	CGGBP1	ENSG00000163320	JASPAR2024	0	repeated_sample		0	repeated_sample
+primary	THC_0731	5	CGGBP1	ENSG00000163320	H12CORE	0	repeated_sample		0	repeated_sample
+primary	THC_0732	5	CSRNP2	ENSG00000110925	JASPAR2024	0	available	2621	0	no_reference_profile
+primary	THC_0732	5	CSRNP2	ENSG00000110925	H12CORE	0	available	2621	0	no_reference_profile
+primary	THC_0733	5	DACH1	ENSG00000276644	JASPAR2024	0	available	0	0	empty
+primary	THC_0733	5	DACH1	ENSG00000276644	H12CORE	0	available	0	0	empty
+primary	THC_0734	5	DR1	ENSG00000117505	JASPAR2024	0	available	3	0	no_reference_profile
+primary	THC_0734	5	DR1	ENSG00000117505	H12CORE	0	available	3	0	no_reference_profile
+primary	THC_0735	5	GLMP	ENSG00000198715	JASPAR2024	0	available	3	0	no_reference_profile
+primary	THC_0735	5	GLMP	ENSG00000198715	H12CORE	0	available	3	0	no_reference_profile
+primary	THC_0736	5	GPBP1L1	ENSG00000159592	JASPAR2024	0	available	0	0	empty
+primary	THC_0736	5	GPBP1L1	ENSG00000159592	H12CORE	0	available	0	0	empty
+primary	THC_0737	5	NKRF	ENSG00000186416	JASPAR2024	0	available	1	0	no_reference_profile
+primary	THC_0737	5	NKRF	ENSG00000186416	H12CORE	0	available	1	0	no_reference_profile
+primary	THC_0738	5	PCGF2	ENSG00000277258	JASPAR2024	0	available	3	0	no_reference_profile
+primary	THC_0738	5	PCGF2	ENSG00000277258	H12CORE	0	available	3	0	no_reference_profile
+primary	THC_0739	5	PHF19	ENSG00000119403	JASPAR2024	0	available	14822	0	no_reference_profile
+primary	THC_0739	5	PHF19	ENSG00000119403	H12CORE	0	available	14822	0	no_reference_profile
+primary	THC_0740	5	PREB	ENSG00000138073	JASPAR2024	0	available	0	0	empty
+primary	THC_0740	5	PREB	ENSG00000138073	H12CORE	0	available	0	0	empty
+primary	THC_0741	5	PURG	ENSG00000172733	JASPAR2024	0	available	1	0	no_reference_profile
+primary	THC_0741	5	PURG	ENSG00000172733	H12CORE	0	available	1	0	no_reference_profile
+primary	THC_0742	5	SCMH1	ENSG00000010803	JASPAR2024	0	available	13	0	no_reference_profile
+primary	THC_0742	5	SCMH1	ENSG00000010803	H12CORE	0	available	13	0	no_reference_profile
+primary	THC_0743	5	RAG1	ENSG00000166349	JASPAR2024	0	available	1140	0	no_reference_profile
+primary	THC_0743	5	RAG1	ENSG00000166349	H12CORE	0	available	1140	0	no_reference_profile
+reference	THC_0744	5	CTCF	ENSG00000102974	JASPAR2024	1	repeated_sample		0	repeated_sample
+reference	THC_0744	5	CTCF	ENSG00000102974	H12CORE	1	repeated_sample		0	repeated_sample
+primary	THC_0754	5	DOT1L	ENSG00000104885	JASPAR2024	0	available	4989	0	no_reference_profile
+primary	THC_0754	5	DOT1L	ENSG00000104885	H12CORE	0	available	4989	0	no_reference_profile
+primary	THC_0755	5	CBX2	ENSG00000173894	JASPAR2024	0	available	4598	0	no_reference_profile
+primary	THC_0755	5	CBX2	ENSG00000173894	H12CORE	0	available	4598	0	no_reference_profile
+primary	THC_0756	5	AHDC1	ENSG00000126705	JASPAR2024	0	no_file		0	no_file
+primary	THC_0756	5	AHDC1	ENSG00000126705	H12CORE	0	no_file		0	no_file
+primary	THC_0757	5	USF3	ENSG00000176542	JASPAR2024	0	available	4137	0	no_reference_profile
+primary	THC_0757	5	USF3	ENSG00000176542	H12CORE	0	available	4137	0	no_reference_profile
+primary	THC_0758	5	FIZ1	ENSG00000179943	JASPAR2024	0	available	30662	0	no_reference_profile
+primary	THC_0758	5	FIZ1	ENSG00000179943	H12CORE	0	available	30662	0	no_reference_profile
+primary	THC_0759	5	KAT7	ENSG00000136504	JASPAR2024	0	available	1851	0	no_reference_profile
+primary	THC_0759	5	KAT7	ENSG00000136504	H12CORE	0	available	1851	0	no_reference_profile
+primary	THC_0760	5	MYT1	ENSG00000196132	JASPAR2024	0	available	8	0	no_reference_profile
+primary	THC_0760	5	MYT1	ENSG00000196132	H12CORE	0	available	8	0	no_reference_profile
+primary	THC_0761	5	TSHZ2	ENSG00000182463	JASPAR2024	0	available	21121	0	no_reference_profile
+primary	THC_0761	5	TSHZ2	ENSG00000182463	H12CORE	0	available	21121	0	no_reference_profile
+primary	THC_0762	5	ZKSCAN4	ENSG00000187626	JASPAR2024	0	no_file		0	no_file
+primary	THC_0762	5	ZKSCAN4	ENSG00000187626	H12CORE	0	no_file		0	no_file
+primary	THC_0763	5	ZNF292	ENSG00000188994	JASPAR2024	0	available	1024	0	no_reference_profile
+primary	THC_0763	5	ZNF292	ENSG00000188994	H12CORE	0	available	1024	0	no_reference_profile
+primary	THC_0764	5	ZNF407	ENSG00000215421	JASPAR2024	0	available	1	0	no_reference_profile
+primary	THC_0764	5	ZNF407	ENSG00000215421	H12CORE	1	available	1	1	scan
+primary	THC_0765	5	ZNF518B	ENSG00000178163	JASPAR2024	0	available	81882	0	no_reference_profile
+primary	THC_0765	5	ZNF518B	ENSG00000178163	H12CORE	0	available	81882	0	no_reference_profile
+primary	THC_0766	5	ZNF532	ENSG00000074657	JASPAR2024	0	available	1090	0	no_reference_profile
+primary	THC_0766	5	ZNF532	ENSG00000074657	H12CORE	0	available	1090	0	no_reference_profile
+primary	THC_0767	5	ZNF551	ENSG00000204519	JASPAR2024	0	available	30615	0	no_reference_profile
+primary	THC_0767	5	ZNF551	ENSG00000204519	H12CORE	0	available	30615	0	no_reference_profile
+primary	THC_0768	5	ZNF569	ENSG00000196437	JASPAR2024	0	available	0	0	empty
+primary	THC_0768	5	ZNF569	ENSG00000196437	H12CORE	0	available	0	0	empty
+primary	THC_0769	5	ZNF575	ENSG00000176472	JASPAR2024	0	available	2240	0	no_reference_profile
+primary	THC_0769	5	ZNF575	ENSG00000176472	H12CORE	0	available	2240	0	no_reference_profile
+primary	THC_0770	5	ZNF579	ENSG00000218891	JASPAR2024	0	available	7617	0	no_reference_profile
+primary	THC_0770	5	ZNF579	ENSG00000218891	H12CORE	0	available	7617	0	no_reference_profile
+primary	THC_0771	5	ZNF592	ENSG00000166716	JASPAR2024	0	available	19223	0	no_reference_profile
+primary	THC_0771	5	ZNF592	ENSG00000166716	H12CORE	0	available	19223	0	no_reference_profile
+primary	THC_0772	5	ZNF608	ENSG00000168916	JASPAR2024	0	available	982	0	no_reference_profile
+primary	THC_0772	5	ZNF608	ENSG00000168916	H12CORE	0	available	982	0	no_reference_profile
+primary	THC_0773	5	ZNF623	ENSG00000183309	JASPAR2024	0	available	23937	0	no_reference_profile
+primary	THC_0773	5	ZNF623	ENSG00000183309	H12CORE	1	available	23937	23937	scan
+primary	THC_0774	5	ZNF639	ENSG00000121864	JASPAR2024	0	available	1	0	no_reference_profile
+primary	THC_0774	5	ZNF639	ENSG00000121864	H12CORE	0	available	1	0	no_reference_profile
+primary	THC_0775	5	ZNF648	ENSG00000179930	JASPAR2024	0	available	9080	0	no_reference_profile
+primary	THC_0775	5	ZNF648	ENSG00000179930	H12CORE	0	available	9080	0	no_reference_profile
+primary	THC_0776	5	ZNF66	ENSG00000160229	JASPAR2024	0	available	11	0	no_reference_profile
+primary	THC_0776	5	ZNF66	ENSG00000160229	H12CORE	0	available	11	0	no_reference_profile
+primary	THC_0777	5	ZNF668	ENSG00000167394	JASPAR2024	0	available	0	0	empty
+primary	THC_0777	5	ZNF668	ENSG00000167394	H12CORE	0	available	0	0	empty
+primary	THC_0778	5	ZNF676	ENSG00000196109	JASPAR2024	0	available	19279	0	no_reference_profile
+primary	THC_0778	5	ZNF676	ENSG00000196109	H12CORE	0	available	19279	0	no_reference_profile
+primary	THC_0779	5	ZNF683	ENSG00000176083	JASPAR2024	0	available	1211	0	no_reference_profile
+primary	THC_0779	5	ZNF683	ENSG00000176083	H12CORE	0	available	1211	0	no_reference_profile
+primary	THC_0780	5	ZNF688	ENSG00000229809	JASPAR2024	0	available	0	0	empty
+primary	THC_0780	5	ZNF688	ENSG00000229809	H12CORE	0	available	0	0	empty
+primary	THC_0781	5	ZNF696	ENSG00000185730	JASPAR2024	0	available	309	0	no_reference_profile
+primary	THC_0781	5	ZNF696	ENSG00000185730	H12CORE	0	available	309	0	no_reference_profile
+primary	THC_0782	5	ZNF70	ENSG00000187792	JASPAR2024	0	available	7806	0	no_reference_profile
+primary	THC_0782	5	ZNF70	ENSG00000187792	H12CORE	0	available	7806	0	no_reference_profile
+primary	THC_0783	5	ZNF705E	ENSG00000214534	JASPAR2024	0	available	3838	0	no_reference_profile
+primary	THC_0783	5	ZNF705E	ENSG00000214534	H12CORE	0	available	3838	0	no_reference_profile
+primary	THC_0784	5	ZNF721	ENSG00000182903	JASPAR2024	0	available	2433	0	no_reference_profile
+primary	THC_0784	5	ZNF721	ENSG00000182903	H12CORE	0	available	2433	0	no_reference_profile
+primary	THC_0785	5	ZNF724	ENSG00000196081	JASPAR2024	0	available	9244	0	no_reference_profile
+primary	THC_0785	5	ZNF724	ENSG00000196081	H12CORE	0	available	9244	0	no_reference_profile
+primary	THC_0786	5	ZNF728	ENSG00000269067	JASPAR2024	0	available	444	0	no_reference_profile
+primary	THC_0786	5	ZNF728	ENSG00000269067	H12CORE	0	available	444	0	no_reference_profile
+primary	THC_0787	5	ZNF746	ENSG00000181220	JASPAR2024	0	available	9506	0	no_reference_profile
+primary	THC_0787	5	ZNF746	ENSG00000181220	H12CORE	0	available	9506	0	no_reference_profile
+primary	THC_0788	5	ZNF772	ENSG00000197128	JASPAR2024	0	available	372	0	no_reference_profile
+primary	THC_0788	5	ZNF772	ENSG00000197128	H12CORE	0	available	372	0	no_reference_profile
+primary	THC_0789	5	ZNF775	ENSG00000196456	JASPAR2024	0	available	14685	0	no_reference_profile
+primary	THC_0789	5	ZNF775	ENSG00000196456	H12CORE	0	available	14685	0	no_reference_profile
+primary	THC_0790	5	ZNF781	ENSG00000196381	JASPAR2024	0	available	2	0	no_reference_profile
+primary	THC_0790	5	ZNF781	ENSG00000196381	H12CORE	0	available	2	0	no_reference_profile
+primary	THC_0791	5	ZNF717	ENSG00000227124	JASPAR2024	0	available	469	0	no_reference_profile
+primary	THC_0791	5	ZNF717	ENSG00000227124	H12CORE	0	available	469	0	no_reference_profile
+primary	THC_0792	5	ZNF788P	ENSG00000214189	JASPAR2024	0	available	0	0	empty
+primary	THC_0792	5	ZNF788P	ENSG00000214189	H12CORE	0	available	0	0	empty
+primary	THC_0793	5	ZNF804A	ENSG00000170396	JASPAR2024	0	available	3	0	no_reference_profile
+primary	THC_0793	5	ZNF804A	ENSG00000170396	H12CORE	0	available	3	0	no_reference_profile
+primary	THC_0794	5	ZNF83	ENSG00000167766	JASPAR2024	0	available	2370	0	no_reference_profile
+primary	THC_0794	5	ZNF83	ENSG00000167766	H12CORE	0	available	2370	0	no_reference_profile
+primary	THC_0795	5	ZNF836	ENSG00000196267	JASPAR2024	0	available	1578	0	no_reference_profile
+primary	THC_0795	5	ZNF836	ENSG00000196267	H12CORE	0	available	1578	0	no_reference_profile
+primary	THC_0796	5	ZNF844	ENSG00000223547	JASPAR2024	0	available	2	0	no_reference_profile
+primary	THC_0796	5	ZNF844	ENSG00000223547	H12CORE	0	available	2	0	no_reference_profile
+primary	THC_0797	5	ZNF850	ENSG00000267041	JASPAR2024	0	available	6520	0	no_reference_profile
+primary	THC_0797	5	ZNF850	ENSG00000267041	H12CORE	0	available	6520	0	no_reference_profile
+primary	THC_0798	5	ZNF878	ENSG00000257446	JASPAR2024	0	available	18952	0	no_reference_profile
+primary	THC_0798	5	ZNF878	ENSG00000257446	H12CORE	0	available	18952	0	no_reference_profile
+primary	THC_0799	5	TET3	ENSG00000187605	JASPAR2024	0	available	18607	0	no_reference_profile
+primary	THC_0799	5	TET3	ENSG00000187605	H12CORE	0	available	18607	0	no_reference_profile
+primary	THC_0800	5	POU5F2	ENSG00000248483	JASPAR2024	0	available	9881	0	no_reference_profile
+primary	THC_0800	5	POU5F2	ENSG00000248483	H12CORE	0	available	9881	0	no_reference_profile
+primary	THC_0801	5	HSFX2	ENSG00000268738	JASPAR2024	0	available	29310	0	no_reference_profile
+primary	THC_0801	5	HSFX2	ENSG00000268738	H12CORE	0	available	29310	0	no_reference_profile
+primary	THC_0802	5	MBD3	ENSG00000071655	JASPAR2024	0	available	1808	0	no_reference_profile
+primary	THC_0802	5	MBD3	ENSG00000071655	H12CORE	0	available	1808	0	no_reference_profile
+primary	THC_0803	5	MBD6	ENSG00000166987	JASPAR2024	0	available	3	0	no_reference_profile
+primary	THC_0803	5	MBD6	ENSG00000166987	H12CORE	0	available	3	0	no_reference_profile
+primary	THC_0804	5	SETDB2	ENSG00000136169	JASPAR2024	0	available	0	0	empty
+primary	THC_0804	5	SETDB2	ENSG00000136169	H12CORE	0	available	0	0	empty
+primary	THC_0805	5	DMTF1	ENSG00000135164	JASPAR2024	0	available	26693	0	no_reference_profile
+primary	THC_0805	5	DMTF1	ENSG00000135164	H12CORE	0	available	26693	0	no_reference_profile
+primary	THC_0806	5	MYPOP	ENSG00000176182	JASPAR2024	0	available	33374	0	no_reference_profile
+primary	THC_0806	5	MYPOP	ENSG00000176182	H12CORE	0	available	33374	0	no_reference_profile
+primary	THC_0807	5	TERF1	ENSG00000147601	JASPAR2024	0	available	702	0	no_reference_profile
+primary	THC_0807	5	TERF1	ENSG00000147601	H12CORE	0	available	702	0	no_reference_profile
+primary	THC_0808	5	TTF1	ENSG00000125482	JASPAR2024	0	available	77636	0	no_reference_profile
+primary	THC_0808	5	TTF1	ENSG00000125482	H12CORE	0	available	77636	0	no_reference_profile
+primary	THC_0809	5	SP100	ENSG00000067066	JASPAR2024	0	available	10152	0	no_reference_profile
+primary	THC_0809	5	SP100	ENSG00000067066	H12CORE	0	available	10152	0	no_reference_profile
+reference	THC_0810	5	SOX2	ENSG00000181449	JASPAR2024	1	available	84648	1000	scan
+reference	THC_0810	5	SOX2	ENSG00000181449	H12CORE	1	available	84648	1000	scan
+reference	THC_0811	5	JUNB	ENSG00000171223	JASPAR2024	1	available	17012	1000	scan
+reference	THC_0811	5	JUNB	ENSG00000171223	H12CORE	1	available	17012	1000	scan
+reference	THC_0812	5	VDR	ENSG00000111424	JASPAR2024	1	available	1074	1000	scan
+reference	THC_0812	5	VDR	ENSG00000111424	H12CORE	1	available	1074	1000	scan
+reference	THC_0813	5	RORB	ENSG00000198963	JASPAR2024	1	available	1735	1000	scan
+reference	THC_0813	5	RORB	ENSG00000198963	H12CORE	1	available	1735	1000	scan
+reference	THC_0814	5	RARA	ENSG00000131759	JASPAR2024	1	available	11325	1000	scan
+reference	THC_0814	5	RARA	ENSG00000131759	H12CORE	1	available	11325	1000	scan
+reference	THC_0815	5	PAX7	ENSG00000009709	JASPAR2024	1	available	17460	1000	scan
+reference	THC_0815	5	PAX7	ENSG00000009709	H12CORE	1	available	17460	1000	scan
+reference	THC_0816	5	MAX	ENSG00000125952	JASPAR2024	1	available	18521	1000	scan
+reference	THC_0816	5	MAX	ENSG00000125952	H12CORE	1	available	18521	1000	scan
+reference	THC_0817	5	MYF6	ENSG00000111046	JASPAR2024	1	available	116483	1000	scan
+reference	THC_0817	5	MYF6	ENSG00000111046	H12CORE	1	available	116483	1000	scan
+reference	THC_0818	5	LEF1	ENSG00000138795	JASPAR2024	1	available	678	678	scan
+reference	THC_0818	5	LEF1	ENSG00000138795	H12CORE	1	available	678	678	scan
+reference	THC_0819	5	MGA	ENSG00000174197	JASPAR2024	1	available	28120	1000	scan
+reference	THC_0819	5	MGA	ENSG00000174197	H12CORE	1	available	28120	1000	scan
+primary	THC_0820	5	THAP4	ENSG00000176946	JASPAR2024	0	available	193	0	no_reference_profile
+primary	THC_0820	5	THAP4	ENSG00000176946	H12CORE	0	available	193	0	no_reference_profile
+primary	THC_0821	5	THAP6	ENSG00000174796	JASPAR2024	0	available	14856	0	no_reference_profile
+primary	THC_0821	5	THAP6	ENSG00000174796	H12CORE	0	available	14856	0	no_reference_profile
+primary	THC_0822	5	THAP8	ENSG00000161277	JASPAR2024	0	available	3950	0	no_reference_profile
+primary	THC_0822	5	THAP8	ENSG00000161277	H12CORE	0	available	3950	0	no_reference_profile
+primary	THC_0823	5	AEBP1	ENSG00000106624	JASPAR2024	0	available	5	0	no_reference_profile
+primary	THC_0823	5	AEBP1	ENSG00000106624	H12CORE	0	available	5	0	no_reference_profile
+primary	THC_0824	5	CC2D1A	ENSG00000132024	JASPAR2024	0	available	2	0	no_reference_profile
+primary	THC_0824	5	CC2D1A	ENSG00000132024	H12CORE	0	available	2	0	no_reference_profile
+primary	THC_0825	5	CENPS	ENSG00000175279	JASPAR2024	0	available	5	0	no_reference_profile
+primary	THC_0825	5	CENPS	ENSG00000175279	H12CORE	0	available	5	0	no_reference_profile
+primary	THC_0826	5	CENPX	ENSG00000169689	JASPAR2024	0	available	5	0	no_reference_profile
+primary	THC_0826	5	CENPX	ENSG00000169689	H12CORE	0	available	5	0	no_reference_profile
+primary	THC_0827	5	CSRNP1	ENSG00000144655	JASPAR2024	0	available	3338	0	no_reference_profile
+primary	THC_0827	5	CSRNP1	ENSG00000144655	H12CORE	0	available	3338	0	no_reference_profile
+primary	THC_0828	5	CSRNP3	ENSG00000178662	JASPAR2024	0	available	1154	0	no_reference_profile
+primary	THC_0828	5	CSRNP3	ENSG00000178662	H12CORE	0	available	1154	0	no_reference_profile
+primary	THC_0829	5	DACH2	ENSG00000126733	JASPAR2024	0	available	6	0	no_reference_profile
+primary	THC_0829	5	DACH2	ENSG00000126733	H12CORE	0	available	6	0	no_reference_profile
+primary	THC_0830	5	DRAP1	ENSG00000175550	JASPAR2024	0	available	25244	0	no_reference_profile
+primary	THC_0830	5	DRAP1	ENSG00000175550	H12CORE	0	available	25244	0	no_reference_profile
+reference	THC_0831	5	YY1	ENSG00000100811	JASPAR2024	1	repeated_sample		0	repeated_sample
+reference	THC_0831	5	YY1	ENSG00000100811	H12CORE	1	repeated_sample		0	repeated_sample
+primary	THC_0832	5	KCNIP3	ENSG00000115041	JASPAR2024	0	available	14026	0	no_reference_profile
+primary	THC_0832	5	KCNIP3	ENSG00000115041	H12CORE	0	available	14026	0	no_reference_profile
+primary	THC_0833	5	PA2G4	ENSG00000170515	JASPAR2024	0	available	3	0	no_reference_profile
+primary	THC_0833	5	PA2G4	ENSG00000170515	H12CORE	0	available	3	0	no_reference_profile
+primary	THC_0834	5	PCGF6	ENSG00000156374	JASPAR2024	0	available	6767	0	no_reference_profile
+primary	THC_0834	5	PCGF6	ENSG00000156374	H12CORE	0	available	6767	0	no_reference_profile
+primary	THC_0835	5	PLSCR1	ENSG00000188313	JASPAR2024	0	available	28	0	no_reference_profile
+primary	THC_0835	5	PLSCR1	ENSG00000188313	H12CORE	0	available	28	0	no_reference_profile
+primary	THC_0836	5	PURB	ENSG00000146676	JASPAR2024	0	available	5	0	no_reference_profile
+primary	THC_0836	5	PURB	ENSG00000146676	H12CORE	0	available	5	0	no_reference_profile
+primary	THC_0837	5	RBCK1	ENSG00000125826	JASPAR2024	0	available	0	0	empty
+primary	THC_0837	5	RBCK1	ENSG00000125826	H12CORE	0	available	0	0	empty
+primary	THC_0838	5	SKIL	ENSG00000136603	JASPAR2024	0	available	38	0	no_reference_profile
+primary	THC_0838	5	SKIL	ENSG00000136603	H12CORE	0	available	38	0	no_reference_profile
+primary	THC_0839	5	SKI	ENSG00000157933	JASPAR2024	0	available	1	0	no_reference_profile
+primary	THC_0839	5	SKI	ENSG00000157933	H12CORE	0	available	1	0	no_reference_profile
+primary	THC_0850	5	ZNF888	ENSG00000213793	JASPAR2024	0	available	7008	0	no_reference_profile
+primary	THC_0850	5	ZNF888	ENSG00000213793	H12CORE	0	available	7008	0	no_reference_profile
+primary	THC_0851	5	ZXDB	ENSG00000198455	JASPAR2024	0	available	16101	0	no_reference_profile
+primary	THC_0851	5	ZXDB	ENSG00000198455	H12CORE	0	available	16101	0	no_reference_profile
+primary	THC_0852	5	ZNF888	ENSG00000213793	JASPAR2024	0	available	3534	0	no_reference_profile
+primary	THC_0852	5	ZNF888	ENSG00000213793	H12CORE	0	available	3534	0	no_reference_profile
+primary	THC_0853	5	ZXDB	ENSG00000198455	JASPAR2024	0	available	9346	0	no_reference_profile
+primary	THC_0853	5	ZXDB	ENSG00000198455	H12CORE	0	available	9346	0	no_reference_profile
+primary	THC_0854	5	ZNF92	ENSG00000146757	JASPAR2024	0	available	5726	0	no_reference_profile
+primary	THC_0854	5	ZNF92	ENSG00000146757	H12CORE	0	available	5726	0	no_reference_profile
+primary	THC_0855	5	ZNF92	ENSG00000146757	JASPAR2024	0	available	5870	0	no_reference_profile
+primary	THC_0855	5	ZNF92	ENSG00000146757	H12CORE	0	available	5870	0	no_reference_profile
+primary	THC_0856	5	MBD1	ENSG00000141644	JASPAR2024	0	no_file		0	no_file
+primary	THC_0856	5	MBD1	ENSG00000141644	H12CORE	0	no_file		0	no_file
+primary	THC_0857	5	MTERF4	ENSG00000122085	JASPAR2024	0	available	79	0	no_reference_profile
+primary	THC_0857	5	MTERF4	ENSG00000122085	H12CORE	0	available	79	0	no_reference_profile
+primary	THC_0858	5	MBD1	ENSG00000141644	JASPAR2024	0	available	113805	0	no_reference_profile
+primary	THC_0858	5	MBD1	ENSG00000141644	H12CORE	0	available	113805	0	no_reference_profile
+primary	THC_0859	5	MTERF4	ENSG00000122085	JASPAR2024	0	available	5	0	no_reference_profile
+primary	THC_0859	5	MTERF4	ENSG00000122085	H12CORE	0	available	5	0	no_reference_profile
+primary	THC_0860	5	BAZ2A	ENSG00000076108	JASPAR2024	0	available	267	0	no_reference_profile
+primary	THC_0860	5	BAZ2A	ENSG00000076108	H12CORE	0	available	267	0	no_reference_profile
+primary	THC_0861	5	MTERF2	ENSG00000120832	JASPAR2024	0	available	201	0	no_reference_profile
+primary	THC_0861	5	MTERF2	ENSG00000120832	H12CORE	0	available	201	0	no_reference_profile
+primary	THC_0862	5	BAZ2A	ENSG00000076108	JASPAR2024	0	available	42	0	no_reference_profile
+primary	THC_0862	5	BAZ2A	ENSG00000076108	H12CORE	0	available	42	0	no_reference_profile
+primary	THC_0863	5	MTERF2	ENSG00000120832	JASPAR2024	0	available	12	0	no_reference_profile
+primary	THC_0863	5	MTERF2	ENSG00000120832	H12CORE	0	available	12	0	no_reference_profile
+reference	THC_0864	5	GABPA	ENSG00000154727	JASPAR2024	1	available	44225	1000	scan
+reference	THC_0864	5	GABPA	ENSG00000154727	H12CORE	1	available	44225	1000	scan
+reference	THC_0865	5	CTCF	ENSG00000102974	JASPAR2024	1	available	75088	1000	scan
+reference	THC_0865	5	CTCF	ENSG00000102974	H12CORE	1	available	75088	1000	scan
+reference	THC_0866	5	GABPA	ENSG00000154727	JASPAR2024	1	available	3899	1000	scan
+reference	THC_0866	5	GABPA	ENSG00000154727	H12CORE	1	available	3899	1000	scan
+reference	THC_0867	5	CTCF	ENSG00000102974	JASPAR2024	1	available	58979	1000	scan
+reference	THC_0867	5	CTCF	ENSG00000102974	H12CORE	1	available	58979	1000	scan
+reference	THC_0868	5	FLI1	ENSG00000151702	JASPAR2024	1	available	65464	1000	scan
+reference	THC_0868	5	FLI1	ENSG00000151702	H12CORE	1	available	65464	1000	scan
+reference	THC_0869	5	JUN	ENSG00000177606	JASPAR2024	1	available	1693	1000	scan
+reference	THC_0869	5	JUN	ENSG00000177606	H12CORE	1	available	1693	1000	scan
+reference	THC_0870	5	FLI1	ENSG00000151702	JASPAR2024	1	available	29078	1000	scan
+reference	THC_0870	5	FLI1	ENSG00000151702	H12CORE	1	available	29078	1000	scan
+reference	THC_0871	5	JUN	ENSG00000177606	JASPAR2024	1	available	32606	1000	scan
+reference	THC_0871	5	JUN	ENSG00000177606	H12CORE	1	available	32606	1000	scan
+primary	THC_0872	5	ZNF700	ENSG00000196757	JASPAR2024	0	repeated_sample		0	repeated_sample
+primary	THC_0872	5	ZNF700	ENSG00000196757	H12CORE	0	repeated_sample		0	repeated_sample
+primary	THC_0873	5	ZNF700	ENSG00000196757	JASPAR2024	0	available	18013	0	no_reference_profile
+primary	THC_0873	5	ZNF700	ENSG00000196757	H12CORE	0	available	18013	0	no_reference_profile
+primary	THC_0876	5	ZNF536	ENSG00000198597	JASPAR2024	0	available	343	0	no_reference_profile
+primary	THC_0876	5	ZNF536	ENSG00000198597	H12CORE	0	available	343	0	no_reference_profile
+primary	THC_0877	5	GPBP1	ENSG00000062194	JASPAR2024	0	available	0	0	empty
+primary	THC_0877	5	GPBP1	ENSG00000062194	H12CORE	0	available	0	0	empty
+reference	THC_0878	5	YY1	ENSG00000100811	JASPAR2024	1	repeated_sample		0	repeated_sample
+reference	THC_0878	5	YY1	ENSG00000100811	H12CORE	1	repeated_sample		0	repeated_sample
+primary	THC_0880	5	ZNF233	ENSG00000159915	JASPAR2024	0	available	3	0	no_reference_profile
+primary	THC_0880	5	ZNF233	ENSG00000159915	H12CORE	0	available	3	0	no_reference_profile
+primary	THC_0881	5	ZNF358	ENSG00000198816	JASPAR2024	0	available	102	0	no_reference_profile
+primary	THC_0881	5	ZNF358	ENSG00000198816	H12CORE	0	available	102	0	no_reference_profile
+primary	THC_0882	5	ZNF469	ENSG00000225614	JASPAR2024	0	available	9	0	no_reference_profile
+primary	THC_0882	5	ZNF469	ENSG00000225614	H12CORE	0	available	9	0	no_reference_profile
+primary	THC_0883	5	ZNF469	ENSG00000225614	JASPAR2024	0	available	0	0	empty
+primary	THC_0883	5	ZNF469	ENSG00000225614	H12CORE	0	available	0	0	empty
+primary	THC_0884	5	ZNF471	ENSG00000196263	JASPAR2024	0	available	40686	0	no_reference_profile
+primary	THC_0884	5	ZNF471	ENSG00000196263	H12CORE	0	available	40686	0	no_reference_profile
+primary	THC_0885	5	ZSCAN2	ENSG00000176371	JASPAR2024	0	available	19764	0	no_reference_profile
+primary	THC_0885	5	ZSCAN2	ENSG00000176371	H12CORE	0	available	19764	0	no_reference_profile
+primary	THC_0886	5	FAM200B	ENSG00000237765	JASPAR2024	0	available	2611	0	no_reference_profile
+primary	THC_0886	5	FAM200B	ENSG00000237765	H12CORE	0	available	2611	0	no_reference_profile
+primary	THC_0887	5	FAM200B	ENSG00000237765	JASPAR2024	0	available	3064	0	no_reference_profile
+primary	THC_0887	5	FAM200B	ENSG00000237765	H12CORE	0	available	3064	0	no_reference_profile
+primary	THC_0888	5	ZNF207	ENSG00000010244	JASPAR2024	0	available	5	0	no_reference_profile
+primary	THC_0888	5	ZNF207	ENSG00000010244	H12CORE	0	available	5	0	no_reference_profile
+primary	THC_0889	5	ZNF230	ENSG00000159882	JASPAR2024	0	available	366	0	no_reference_profile
+primary	THC_0889	5	ZNF230	ENSG00000159882	H12CORE	0	available	366	0	no_reference_profile
+primary	THC_0890	5	ZNF234	ENSG00000263002	JASPAR2024	0	available	1116	0	no_reference_profile
+primary	THC_0890	5	ZNF234	ENSG00000263002	H12CORE	0	available	1116	0	no_reference_profile
+primary	THC_0891	5	ZNF493	ENSG00000196268	JASPAR2024	0	available	896	0	no_reference_profile
+primary	THC_0891	5	ZNF493	ENSG00000196268	H12CORE	0	available	896	0	no_reference_profile
+primary	THC_0895	5	ZNF280D	ENSG00000137871	JASPAR2024	0	available	8915	0	no_reference_profile
+primary	THC_0895	5	ZNF280D	ENSG00000137871	H12CORE	0	available	8915	0	no_reference_profile
+primary	THC_0896	5	GPBP1	ENSG00000062194	JASPAR2024	0	available	17	0	no_reference_profile
+primary	THC_0896	5	GPBP1	ENSG00000062194	H12CORE	0	available	17	0	no_reference_profile
+primary	THC_0897	5	ZNF536	ENSG00000198597	JASPAR2024	0	available	1	0	no_reference_profile
+primary	THC_0897	5	ZNF536	ENSG00000198597	H12CORE	0	available	1	0	no_reference_profile
+primary	THC_0898	5	ZNF286B	ENSG00000249459	JASPAR2024	0	available	410	0	no_reference_profile
+primary	THC_0898	5	ZNF286B	ENSG00000249459	H12CORE	0	available	410	0	no_reference_profile
+primary	THC_0899	5	ZNF286B	ENSG00000249459	JASPAR2024	0	available	7	0	no_reference_profile
+primary	THC_0899	5	ZNF286B	ENSG00000249459	H12CORE	0	available	7	0	no_reference_profile
+primary	THC_0901	5	ZNF14	ENSG00000105708	JASPAR2024	0	available	193	0	no_reference_profile
+primary	THC_0901	5	ZNF14	ENSG00000105708	H12CORE	0	available	193	0	no_reference_profile
+primary	THC_0902	5	ZBED2	ENSG00000177494	JASPAR2024	1	available	1263	1263	scan
+primary	THC_0902	5	ZBED2	ENSG00000177494	H12CORE	0	available	1263	0	no_reference_profile
+primary	THC_0903	5	ZSCAN12	ENSG00000158691	JASPAR2024	0	available	10600	0	no_reference_profile
+primary	THC_0903	5	ZSCAN12	ENSG00000158691	H12CORE	0	available	10600	0	no_reference_profile
+primary	THC_0904	5	PRDM5	ENSG00000138738	JASPAR2024	1	available	100544	100544	scan
+primary	THC_0904	5	PRDM5	ENSG00000138738	H12CORE	1	available	100544	100544	scan
+primary	THC_0905	5	ZNF606	ENSG00000166704	JASPAR2024	0	available	590	0	no_reference_profile
+primary	THC_0905	5	ZNF606	ENSG00000166704	H12CORE	0	available	590	0	no_reference_profile
+primary	THC_0906	5	ZNF446	ENSG00000083838	JASPAR2024	0	available	0	0	empty
+primary	THC_0906	5	ZNF446	ENSG00000083838	H12CORE	0	available	0	0	empty
+primary	THC_0907	5	ZXDC	ENSG00000070476	JASPAR2024	0	available	17450	0	no_reference_profile
+primary	THC_0907	5	ZXDC	ENSG00000070476	H12CORE	0	available	17450	0	no_reference_profile
+primary	THC_0908	5	ZNF347	ENSG00000197937	JASPAR2024	0	available	20283	0	no_reference_profile
+primary	THC_0908	5	ZNF347	ENSG00000197937	H12CORE	0	available	20283	0	no_reference_profile
+primary	THC_0909	5	ZNF750	ENSG00000141579	JASPAR2024	0	available	869	0	no_reference_profile
+primary	THC_0909	5	ZNF750	ENSG00000141579	H12CORE	0	available	869	0	no_reference_profile
+primary	THC_0910	5	ZNF362	ENSG00000160094	JASPAR2024	0	no_file		0	no_file
+primary	THC_0910	5	ZNF362	ENSG00000160094	H12CORE	1	no_file		0	no_file
+primary	THC_0911	5	ZXDA	ENSG00000198205	JASPAR2024	0	available	660	0	no_reference_profile
+primary	THC_0911	5	ZXDA	ENSG00000198205	H12CORE	0	available	660	0	no_reference_profile
+primary	THC_0912	5	ANKZF1	ENSG00000163516	JASPAR2024	0	available	2	0	no_reference_profile
+primary	THC_0912	5	ANKZF1	ENSG00000163516	H12CORE	0	available	2	0	no_reference_profile

@@ -6,26 +6,40 @@ import re
 import os
 
 
-def parse(file_name, outdir):
-    with open(file_name, 'r') as file:
-        html_content = file.read()
-    matches = re.findall('data.?=.?([\s\S]*?);', html_content)
-    if len(matches) < 1:
+def read_data(html):
+    match = re.search(r'\bdata\s*=\s*(?={)', html)
+    if match is None:
         raise ValueError('Could not find "data" variable in centrimo.html.')
 
-    data = json.loads(matches[0])
+    return json.JSONDecoder().raw_decode(html, match.end())[0]
+
+
+def parse(file_name, outdir):
+    with open(file_name, 'r') as file:
+        data = read_data(file.read())
 
     # ---------------------- meta.txt ----------------------
 
-    keys = ['uid', 'id', 'alt', 'len', 'motif_evalue',
-            'n_tested', 'total_sites']
+    keys = ['uid', 'id', 'alt', 'len', 'motif_evalue', 'n_tested',
+            'n_sequences', 'total_sites', 'sites_in_bin', 'bin_width',
+            'total_width', 'log_adj_pvalue']
 
     with open(outdir + '/meta.txt', 'w') as f:
         f.write('\t'.join(keys) + '\n')
 
         for i, motif in enumerate(data['motifs']):
-            motif['uid'] = "motif_" + str(i).zfill(5)
-            line = [str(motif[key]) for key in keys]
+            if len(motif['peaks']) != 1 or motif['peaks'][0]['center'] != 0:
+                raise ValueError('Expected one central window per motif: '
+                                 'run CentriMo without --local.')
+
+            peak = motif['peaks'][0]
+            motif.update(uid='motif_' + str(i).zfill(5),
+                         n_sequences=data['sequence_db']['count'],
+                         sites_in_bin=peak['sites'],
+                         bin_width=peak['spread'],
+                         total_width=data['seqlen'] - motif['len'] + 1,
+                         log_adj_pvalue=peak['log_adj_pvalue'])
+            line = [str(motif.get(key, '')) for key in keys]
 
             f.write('\t'.join(line) + '\n')
 
