@@ -45,7 +45,7 @@ def parse(file_name, outdir):
                     line.append('NA')
                 else:
                     line.append(str(motif['sites'][i]))
-                    f.write('\t'.join(line) + '\n')
+            f.write('\t'.join(line) + '\n')
 
 
 if __name__ == '__main__':
